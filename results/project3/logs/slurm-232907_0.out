@@ -1,0 +1,119 @@
+CUDA available: True
+CUDA device: NVIDIA GeForce RTX 2080 Ti
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 9504.35it/s]
+trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
+Tokenizing train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Tokenizing train dataset:   2%|▏         | 117/5336 [00:00<00:04, 1153.58 examples/s]Tokenizing train dataset:   4%|▍         | 237/5336 [00:00<00:04, 1176.31 examples/s]Tokenizing train dataset:   7%|▋         | 357/5336 [00:00<00:04, 1181.79 examples/s]Tokenizing train dataset:   9%|▉         | 479/5336 [00:00<00:04, 1190.76 examples/s]Tokenizing train dataset:  12%|█▏        | 658/5336 [00:00<00:03, 1189.21 examples/s]Tokenizing train dataset:  16%|█▌        | 835/5336 [00:00<00:03, 1182.17 examples/s]Tokenizing train dataset:  18%|█▊        | 954/5336 [00:00<00:03, 1182.98 examples/s]Tokenizing train dataset:  21%|██        | 1115/5336 [00:01<00:04, 1014.30 examples/s]Tokenizing train dataset:  23%|██▎       | 1230/5336 [00:01<00:03, 1044.72 examples/s]Tokenizing train dataset:  25%|██▌       | 1345/5336 [00:01<00:03, 1069.40 examples/s]Tokenizing train dataset:  27%|██▋       | 1457/5336 [00:01<00:03, 1080.94 examples/s]Tokenizing train dataset:  29%|██▉       | 1574/5336 [00:01<00:03, 1101.76 examples/s]Tokenizing train dataset:  32%|███▏      | 1688/5336 [00:01<00:03, 1110.50 examples/s]Tokenizing train dataset:  34%|███▍      | 1804/5336 [00:01<00:03, 1121.89 examples/s]Tokenizing train dataset:  36%|███▌      | 1919/5336 [00:01<00:03, 1127.65 examples/s]Tokenizing train dataset:  39%|███▉      | 2068/5336 [00:01<00:03, 1071.91 examples/s]Tokenizing train dataset:  41%|████      | 2184/5336 [00:01<00:02, 1092.18 examples/s]Tokenizing train dataset:  43%|████▎     | 2300/5336 [00:02<00:02, 1108.20 examples/s]Tokenizing train dataset:  45%|████▌     | 2418/5336 [00:02<00:02, 1124.39 examples/s]Tokenizing train dataset:  49%|████▊     | 2590/5336 [00:02<00:02, 1130.14 examples/s]Tokenizing train dataset:  51%|█████     | 2704/5336 [00:02<00:02, 1130.53 examples/s]Tokenizing train dataset:  53%|█████▎    | 2819/5336 [00:02<00:02, 1132.10 examples/s]Tokenizing train dataset:  56%|█████▌    | 2987/5336 [00:02<00:02, 1122.43 examples/s]Tokenizing train dataset:  59%|█████▊    | 3131/5336 [00:02<00:02, 1063.31 examples/s]Tokenizing train dataset:  61%|██████    | 3246/5336 [00:02<00:01, 1084.56 examples/s]Tokenizing train dataset:  63%|██████▎   | 3362/5336 [00:03<00:01, 1100.85 examples/s]Tokenizing train dataset:  65%|██████▌   | 3478/5336 [00:03<00:01, 1112.56 examples/s]Tokenizing train dataset:  67%|██████▋   | 3595/5336 [00:03<00:01, 1124.77 examples/s]Tokenizing train dataset:  70%|██████▉   | 3710/5336 [00:03<00:01, 1128.93 examples/s]Tokenizing train dataset:  72%|███████▏  | 3830/5336 [00:03<00:01, 1145.74 examples/s]Tokenizing train dataset:  74%|███████▍  | 3945/5336 [00:03<00:01, 1141.99 examples/s]Tokenizing train dataset:  77%|███████▋  | 4114/5336 [00:03<00:01, 1079.66 examples/s]Tokenizing train dataset:  79%|███████▉  | 4227/5336 [00:03<00:01, 1090.03 examples/s]Tokenizing train dataset:  81%|████████▏ | 4344/5336 [00:03<00:00, 1108.81 examples/s]Tokenizing train dataset:  84%|████████▎ | 4458/5336 [00:04<00:00, 1116.17 examples/s]Tokenizing train dataset:  86%|████████▌ | 4577/5336 [00:04<00:00, 1133.98 examples/s]Tokenizing train dataset:  89%|████████▊ | 4726/5336 [00:04<00:00, 1076.38 examples/s]Tokenizing train dataset:  91%|█████████ | 4845/5336 [00:04<00:00, 1105.11 examples/s]Tokenizing train dataset:  93%|█████████▎| 4984/5336 [00:04<00:00, 795.39 examples/s] Tokenizing train dataset:  96%|█████████▌| 5128/5336 [00:04<00:00, 840.46 examples/s]Tokenizing train dataset:  98%|█████████▊| 5244/5336 [00:04<00:00, 906.72 examples/s]Tokenizing train dataset: 100%|██████████| 5336/5336 [00:04<00:00, 1071.89 examples/s]
+Building labels for train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Building labels for train dataset:  19%|█▊        | 1000/5336 [00:00<00:00, 8940.52 examples/s]Building labels for train dataset:  40%|███▉      | 2115/5336 [00:00<00:00, 10178.43 examples/s]Building labels for train dataset:  60%|██████    | 3212/5336 [00:00<00:00, 10527.72 examples/s]Building labels for train dataset:  81%|████████▏ | 4337/5336 [00:00<00:00, 10805.31 examples/s]Building labels for train dataset: 100%|██████████| 5336/5336 [00:00<00:00, 10292.47 examples/s]
+Truncating train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Truncating train dataset:  37%|███▋      | 2000/5336 [00:00<00:00, 13690.88 examples/s]Truncating train dataset:  75%|███████▍  | 4000/5336 [00:00<00:00, 13793.62 examples/s]Truncating train dataset: 100%|██████████| 5336/5336 [00:00<00:00, 13589.13 examples/s]
+Dropping fully masked examples from train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Dropping fully masked examples from train dataset: 100%|██████████| 5336/5336 [00:00<00:00, 65266.91 examples/s]
+Tokenizing eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Tokenizing eval dataset:  20%|█▉        | 116/592 [00:00<00:00, 1138.99 examples/s]Tokenizing eval dataset:  40%|███▉      | 234/592 [00:00<00:00, 1156.48 examples/s]Tokenizing eval dataset:  59%|█████▉    | 352/592 [00:00<00:00, 1163.98 examples/s]Tokenizing eval dataset:  79%|███████▉  | 469/592 [00:00<00:00, 1164.84 examples/s]Tokenizing eval dataset:  99%|█████████▉| 589/592 [00:00<00:00, 1173.85 examples/s]Tokenizing eval dataset: 100%|██████████| 592/592 [00:00<00:00, 1086.71 examples/s]
+Building labels for eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Building labels for eval dataset: 100%|██████████| 592/592 [00:00<00:00, 8625.31 examples/s]
+Truncating eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 592/592 [00:00<00:00, 13392.09 examples/s]
+Dropping fully masked examples from eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Dropping fully masked examples from eval dataset: 100%|██████████| 592/592 [00:00<00:00, 57199.45 examples/s]
+[RANK 0] Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+  0%|          | 0/84 [00:00<?, ?it/s]WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+Traceback (most recent call last):
+  File "/var/scratch/aha414/nlp-project/part3/utils/fine_tuning.py", line 190, in <module>
+    training_set_from_cross_validation_sets(folds=folds, fold=args.fold, output_dir=args.output_dir)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/part3/utils/fine_tuning.py", line 187, in training_set_from_cross_validation_sets
+    ft.train(training_set=training_set, validation_set=validation_set, fold=fold, output_dir=output_dir)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/part3/utils/fine_tuning.py", line 106, in train
+    trainer.train()
+    ~~~~~~~~~~~~~^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 1591, in train
+    return inner_training_loop(
+        args=args,
+    ...<2 lines>...
+        ignore_keys_for_eval=ignore_keys_for_eval,
+    )
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 1675, in _inner_training_loop
+    self._run_epoch(
+    ~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<9 lines>...
+        steps_trained_in_current_epoch=steps_trained_in_current_epoch,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 1954, in _run_epoch
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/trl/trainer/sft_trainer.py", line 1788, in training_step
+    return super().training_step(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 2117, in training_step
+    model.train()
+    ~~~~~~~~~~~^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 2917, in train
+    module.train(mode)
+    ~~~~~~~~~~~~^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 2917, in train
+    module.train(mode)
+    ~~~~~~~~~~~~^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py", line 5099, in train
+    self.kernels_mode = Mode.INFERENCE if not mode else Mode.TRAINING
+    ^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 2083, in __setattr__
+    super().__setattr__(name, value)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py", line 4854, in kernels_mode
+    self.set_use_kernels(value is not None, mode=value)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py", line 3921, in set_use_kernels
+    kernelize(self, device_map=device_map)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/utils/generic.py", line 341, in wrapper
+    return fn(*args, **kwargs)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/integrations/hub_kernels.py", line 521, in kernelize
+    _kernels_kernelize(model, device=used_device, mode=used_mode, use_fallback=KernelizeFallback.ALL)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/layer/kernelize.py", line 273, in kernelize
+    kernelize_layer(
+    ~~~~~~~~~~~~~~~^
+        kernel_func,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        device_index=device_index,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 690, in kernelize_layer
+    layer = _get_layer_memoize(repo, module_class)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 822, in _get_layer_memoize
+    layer = repo.load()
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 148, in load
+    kernel = get_kernel(
+        self._repo_id,
+    ...<4 lines>...
+        check_arch=self._check_arch,
+    )
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/load.py", line 194, in get_kernel
+    return get_kernel_with_resolver(
+        api=api,
+    ...<4 lines>...
+        metadata_validator=AllMetadataValidator(validators=validators),
+    )
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/load.py", line 114, in get_kernel_with_resolver
+    tree = resolve_kernel_tree(
+        api=api,
+    ...<2 lines>...
+        resolver=resolver,
+    )
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/deps.py", line 115, in resolve_kernel_tree
+    location = resolver.resolve(api=api, backend=backend, kernel=kernel) if resolver else None
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/resolver.py", line 293, in resolve
+    location = resolver.resolve(api=api, backend=backend, kernel=kernel)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/resolver.py", line 387, in resolve
+    revision = resolve_kernel_version(kernel.repo_id, kernel.version, local_files_only=True)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/_versions.py", line 214, in resolve_kernel_version
+    version_ref = resolve_version_spec_as_ref(repo_id, version.version, local_files_only=local_files_only)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/kernels/_internals/_versions.py", line 79, in resolve_version_spec_as_ref
+    raise ValueError(
+    ...<3 lines>...
+    )
+ValueError: Version 2 of 'kernels-community/rotary' is not available in the local cache and Hugging Face Hub is in offline mode. Download the kernel while online first, or pass an explicit `revision=<commit>`.
+  0%|          | 0/84 [00:00<?, ?it/s]

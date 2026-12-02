@@ -1,0 +1,84 @@
+CUDA available: True
+CUDA device: NVIDIA GeForce RTX 2080 Ti
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 7803.36it/s]
+trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
+Tokenizing train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Tokenizing train dataset:   2%|▏         | 114/5336 [00:00<00:04, 1125.69 examples/s]Tokenizing train dataset:   4%|▍         | 230/5336 [00:00<00:04, 1141.73 examples/s]Tokenizing train dataset:   6%|▋         | 346/5336 [00:00<00:04, 1145.87 examples/s]Tokenizing train dataset:   9%|▊         | 463/5336 [00:00<00:04, 1149.51 examples/s]Tokenizing train dataset:  11%|█         | 579/5336 [00:00<00:04, 1151.23 examples/s]Tokenizing train dataset:  14%|█▍        | 752/5336 [00:00<00:03, 1147.12 examples/s]Tokenizing train dataset:  16%|█▋        | 870/5336 [00:00<00:03, 1151.85 examples/s]Tokenizing train dataset:  18%|█▊        | 986/5336 [00:00<00:03, 1151.22 examples/s]Tokenizing train dataset:  21%|██        | 1111/5336 [00:01<00:04, 975.54 examples/s]Tokenizing train dataset:  23%|██▎       | 1225/5336 [00:01<00:04, 1014.60 examples/s]Tokenizing train dataset:  25%|██▌       | 1338/5336 [00:01<00:03, 1042.83 examples/s]Tokenizing train dataset:  27%|██▋       | 1451/5336 [00:01<00:03, 1064.49 examples/s]Tokenizing train dataset:  29%|██▉       | 1563/5336 [00:01<00:03, 1075.23 examples/s]Tokenizing train dataset:  31%|███▏      | 1678/5336 [00:01<00:03, 1095.39 examples/s]Tokenizing train dataset:  34%|███▎      | 1791/5336 [00:01<00:03, 1104.24 examples/s]Tokenizing train dataset:  36%|███▌      | 1905/5336 [00:01<00:03, 1112.58 examples/s]Tokenizing train dataset:  38%|███▊      | 2054/5336 [00:01<00:03, 1044.83 examples/s]Tokenizing train dataset:  41%|████▏     | 2214/5336 [00:02<00:02, 1049.57 examples/s]Tokenizing train dataset:  44%|████▎     | 2326/5336 [00:02<00:02, 1064.37 examples/s]Tokenizing train dataset:  46%|████▌     | 2436/5336 [00:02<00:02, 1071.40 examples/s]Tokenizing train dataset:  48%|████▊     | 2547/5336 [00:02<00:02, 1079.19 examples/s]Tokenizing train dataset:  50%|████▉     | 2658/5336 [00:02<00:02, 1086.16 examples/s]Tokenizing train dataset:  52%|█████▏    | 2771/5336 [00:02<00:02, 1096.42 examples/s]Tokenizing train dataset:  54%|█████▍    | 2886/5336 [00:02<00:02, 1109.88 examples/s]Tokenizing train dataset:  56%|█████▌    | 3000/5336 [00:02<00:02, 1036.07 examples/s]Tokenizing train dataset:  58%|█████▊    | 3109/5336 [00:02<00:02, 1048.52 examples/s]Tokenizing train dataset:  60%|██████    | 3221/5336 [00:02<00:01, 1065.86 examples/s]Tokenizing train dataset:  63%|██████▎   | 3382/5336 [00:03<00:01, 1064.09 examples/s]Tokenizing train dataset:  65%|██████▌   | 3490/5336 [00:03<00:01, 1066.14 examples/s]Tokenizing train dataset:  67%|██████▋   | 3600/5336 [00:03<00:01, 1071.99 examples/s]Tokenizing train dataset:  70%|██████▉   | 3709/5336 [00:03<00:01, 1074.80 examples/s]Tokenizing train dataset:  72%|███████▏  | 3824/5336 [00:03<00:01, 1093.59 examples/s]Tokenizing train dataset:  74%|███████▍  | 3940/5336 [00:03<00:01, 1110.29 examples/s]Tokenizing train dataset:  77%|███████▋  | 4084/5336 [00:03<00:01, 1048.95 examples/s]Tokenizing train dataset:  79%|███████▊  | 4197/5336 [00:03<00:01, 1068.47 examples/s]Tokenizing train dataset:  81%|████████  | 4309/5336 [00:03<00:00, 1080.93 examples/s]Tokenizing train dataset:  83%|████████▎ | 4419/5336 [00:04<00:00, 1083.74 examples/s]Tokenizing train dataset:  85%|████████▍ | 4532/5336 [00:04<00:00, 1092.58 examples/s]Tokenizing train dataset:  87%|████████▋ | 4645/5336 [00:04<00:00, 1101.48 examples/s]Tokenizing train dataset:  89%|████████▉ | 4759/5336 [00:04<00:00, 1109.55 examples/s]Tokenizing train dataset:  91%|█████████▏| 4873/5336 [00:04<00:00, 1115.14 examples/s]Tokenizing train dataset:  93%|█████████▎| 4987/5336 [00:04<00:00, 1120.33 examples/s]Tokenizing train dataset:  96%|█████████▌| 5125/5336 [00:04<00:00, 1040.34 examples/s]Tokenizing train dataset:  98%|█████████▊| 5236/5336 [00:04<00:00, 1056.76 examples/s]Tokenizing train dataset: 100%|██████████| 5336/5336 [00:04<00:00, 1078.78 examples/s]
+Building labels for train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Building labels for train dataset:  19%|█▊        | 1000/5336 [00:00<00:00, 8651.56 examples/s]Building labels for train dataset:  39%|███▉      | 2098/5336 [00:00<00:00, 9933.18 examples/s]Building labels for train dataset:  60%|█████▉    | 3176/5336 [00:00<00:00, 10304.42 examples/s]Building labels for train dataset:  80%|████████  | 4283/5336 [00:00<00:00, 10597.31 examples/s]Building labels for train dataset: 100%|██████████| 5336/5336 [00:00<00:00, 10115.94 examples/s]
+Truncating train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Truncating train dataset:  37%|███▋      | 2000/5336 [00:00<00:00, 13569.83 examples/s]Truncating train dataset:  75%|███████▍  | 4000/5336 [00:00<00:00, 13784.68 examples/s]Truncating train dataset: 100%|██████████| 5336/5336 [00:00<00:00, 13321.15 examples/s]
+Dropping fully masked examples from train dataset:   0%|          | 0/5336 [00:00<?, ? examples/s]Dropping fully masked examples from train dataset: 100%|██████████| 5336/5336 [00:00<00:00, 67919.62 examples/s]
+Tokenizing eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Tokenizing eval dataset:  19%|█▉        | 112/592 [00:00<00:00, 1102.43 examples/s]Tokenizing eval dataset:  38%|███▊      | 224/592 [00:00<00:00, 1110.70 examples/s]Tokenizing eval dataset:  57%|█████▋    | 337/592 [00:00<00:00, 1118.30 examples/s]Tokenizing eval dataset:  76%|███████▌  | 450/592 [00:00<00:00, 1119.59 examples/s]Tokenizing eval dataset:  95%|█████████▌| 565/592 [00:00<00:00, 1127.86 examples/s]Tokenizing eval dataset: 100%|██████████| 592/592 [00:00<00:00, 1050.44 examples/s]
+Building labels for eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Building labels for eval dataset: 100%|██████████| 592/592 [00:00<00:00, 8573.49 examples/s]
+Truncating eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 592/592 [00:00<00:00, 13226.10 examples/s]
+Dropping fully masked examples from eval dataset:   0%|          | 0/592 [00:00<?, ? examples/s]Dropping fully masked examples from eval dataset: 100%|██████████| 592/592 [00:00<00:00, 56641.00 examples/s]
+[RANK 0] Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+  0%|          | 0/84 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/var/scratch/aha414/nlp-project/part3/utils/fine_tuning.py", line 190, in <module>
+    training_set_from_cross_validation_sets(folds=folds, fold=args.fold, output_dir=args.output_dir)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/part3/utils/fine_tuning.py", line 187, in training_set_from_cross_validation_sets
+    ft.train(training_set=training_set, validation_set=validation_set, fold=fold, output_dir=output_dir)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/part3/utils/fine_tuning.py", line 106, in train
+    trainer.train()
+    ~~~~~~~~~~~~~^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 1591, in train
+    return inner_training_loop(
+        args=args,
+    ...<2 lines>...
+        ignore_keys_for_eval=ignore_keys_for_eval,
+    )
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 1675, in _inner_training_loop
+    self._run_epoch(
+    ~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<9 lines>...
+        steps_trained_in_current_epoch=steps_trained_in_current_epoch,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 1954, in _run_epoch
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/trl/trainer/sft_trainer.py", line 1788, in training_step
+    return super().training_step(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/transformers/trainer.py", line 2163, in training_step
+    self.accelerator.backward(loss, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/accelerate/accelerator.py", line 2767, in backward
+    loss.backward(**kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/autograd/graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/torch/autograd/function.py", line 452, in apply
+    return user_fn(self, *args)
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/trl/kernels/chunked_logprob.py", line 734, in backward
+    _addmm_fp32(grad_hidden[token_start:token_end], tile, w_chunk)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/scratch/aha414/nlp-project/.venv/lib/python3.14/site-packages/trl/kernels/chunked_logprob.py", line 62, in _addmm_fp32
+    torch.addmm(acc, a, b, out_dtype=torch.float32, out=acc)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: gemm input type at::BFloat16 and output type float is only supported for CUDA devices with compute capability 8.0 or higher
+  0%|          | 0/84 [00:03<?, ?it/s]
