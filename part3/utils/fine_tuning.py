@@ -10,6 +10,8 @@ from transformers import AutoTokenizer,AutoModelForCausalLM, DataCollatorForLang
 from peft import LoraConfig, get_peft_model
 from trl import SFTConfig, SFTTrainer
 
+from generate import INSTRUCTION, LETTERS  # same prompt as at generation time
+
 class FineTuning:
     def __init__(self, device: str, model_name: str, use_bf16: bool):
         self.device = device
@@ -78,18 +80,10 @@ class FineTuning:
         self.model.print_trainable_parameters()
 
     def _create_text_from_example(self, example):
-        instruction = """You are a bot that predicts the category of a news article. 
-        The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology. 
-        Just respond with the letter of the category (A/B/C/D).\n\n"""
-
-        #{0: "World", 1: "Sports", 2: "Business", 3: "Science/Technology"}
-        map_label_to_topic = {0: "A", 1: "B", 2: "C", 3: "D"}
-        topic = map_label_to_topic[example[1]]
-
         instance = f"Input: {example[0]}\nAnswer:"
-        datapoint = [{"role": "system", "content": f"{instruction}"},
+        datapoint = [{"role": "system", "content": INSTRUCTION},
                     {"role": "user", "content": instance},
-                    {"role": "assistant", "content": topic}]
+                    {"role": "assistant", "content": LETTERS[example[1]]}]
         
         return datapoint
     
@@ -105,7 +99,7 @@ class FineTuning:
     
     def _tokenize(self, example):
         # Tokenize without padding; DataCollatorForLanguageModeling pads dynamically per batch
-        return self.tokenizer(example["text"], truncation=True, max_length=256, padding=False)
+        return self.tokenizer(example["text"], truncation=True, max_length=512, padding=False)
 
     def train(self, training_set: list[dict], validation_set: list[dict], fold: int, output_dir: str):
         self._prepare_peft_model()
@@ -167,20 +161,20 @@ if __name__ == "__main__":
     args.add_argument("--fold", type=int, default=None)
     args.add_argument("--device", type=str, default="cuda")
     args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct")
-    args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
+    args.add_argument("--input_path", type=str, default="part3/data/cross_validation_sets.pkl")
     args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
-    args.add_argument("--output_dir", type=str, default="/home/eilia/nlp1/part3/lora-models")
+    args.add_argument("--output_dir", type=str, default="part3/lora-models")
     args.add_argument("--seed", type=int, default=0)
     args.add_argument("--num_train_epochs", type=int, default=1)
     args.add_argument("--per_device_train_batch_size", type=int, default=64)
     args.add_argument("--per_device_eval_batch_size", type=int, default=64)
     args.add_argument("--learning_rate", type=float, default=2e-4)
-    args.add_argument("--logging_steps", type=int, default=1000)
+    args.add_argument("--logging_steps", type=int, default=10)
     args.add_argument("--save_strategy", type=str, default="epoch")
     args.add_argument("--report_to", type=str, default="none")
-    args.add_argument("--eval_steps", type=int, default=1000)
+    args.add_argument("--eval_steps", type=int, default=10)
     args.add_argument("--eval_strategy", type=str, default="steps")
-    args.add_argument("--save_steps", type=int, default=1000)
+    args.add_argument("--save_steps", type=int, default=10)
     args.add_argument("--r", type=int, default=8)
     args.add_argument("--lora_alpha", type=int, default=16)
     args.add_argument("--lora_dropout", type=float, default=0.05)
@@ -208,8 +202,12 @@ if __name__ == "__main__":
     folds = cross_validation_sets[0] if isinstance(cross_validation_sets, list) else cross_validation_sets
 
     def training_set_from_cross_validation_sets(folds: dict, fold: int, output_dir: str):
-        training_set = folds[fold]["training"]
-        validation_set = folds[fold]["validation"]
+        # The fold's "validation" part is its test fold, so we keep it out of training. As in project 2,
+        # 10% of the training part becomes a dev set (for the eval loss and for choosing settings).
+        training_set = list(folds[fold]["training"])
+        random.Random(args.seed).shuffle(training_set)
+        n_dev = len(training_set) // 10
+        validation_set, training_set = training_set[:n_dev], training_set[n_dev:]
 
         ft.train(training_set=training_set, validation_set=validation_set, fold=fold, output_dir=output_dir)
 

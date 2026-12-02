@@ -5,13 +5,24 @@ import argparse
 import os
 import json
 import random
+import re
 from transformers import AutoTokenizer, AutoModelForCausalLM, set_seed
 from peft import PeftModel
 from tqdm import tqdm
 
+# ISEAR: label ids follow this order (same as explore_data.py). Fine-tuning imports these, so prompts always match.
+LABELS = ["joy", "fear", "anger", "sadness", "disgust", "shame", "guilt"]
+LETTERS = "ABCDEFG"
+OPTIONS = ", ".join(f"({l}) {e}" for l, e in zip(LETTERS, LABELS))
+INSTRUCTION = (
+    "You are a bot that predicts which emotion a person felt in the situation they describe. "
+    f"The options are: {OPTIONS}. "
+    "Just respond with the letter of the emotion (A/B/C/D/E/F/G)."
+)
+
 class Generation:
     def __init__(self, model_name: str, device: str, 
-                max_new_tokens: int = 300, use_bf16: bool = True, adapter_path: str = None):
+                max_new_tokens: int = 10, use_bf16: bool = True, adapter_path: str = None):
         
         self.device = device
         self.max_new_tokens = max_new_tokens
@@ -62,7 +73,7 @@ class Generation:
         )
         if isinstance(t, torch.Tensor):
             t = t.tolist()
-        if isinstance(t, dict):
+        if hasattr(t, "keys"):  # dict or BatchEncoding (newer transformers versions)
             t = t["input_ids"]
         # apply_chat_template may return a nested batch of size 1
         if len(t) > 0 and isinstance(t[0], list):
@@ -169,16 +180,14 @@ class Generation:
         return generated_tokens, grouped
 
 def parse_generated_string(generated_string: str) -> int:
-    if "A" in generated_string:
-        return 0
-    elif "B" in generated_string:
-        return 1
-    elif "C" in generated_string:
-        return 2
-    elif "D" in generated_string:
-        return 3
-    else:
-        return -1
+    # First standalone letter A-G ("C", "(C)", "C) anger"); -1 if there is none.
+    # (The tutorial checked `"A" in string`, so any capital A, e.g. in "Answer", counted as A.)
+    match = re.search(r"\b([A-G])\b", generated_string)
+    if match:
+        return LETTERS.index(match.group(1))
+    # Fallback: the emotion word itself ("joy"), as the base model sometimes answers that way
+    words = re.findall(r"[a-z]+", generated_string.lower())
+    return next((LABELS.index(w) for w in words if w in LABELS), -1)
 
 
 if __name__ == "__main__":
@@ -188,12 +197,13 @@ if __name__ == "__main__":
     args.add_argument("--instruction_type", type=str, default="0-shot", choices=["0-shot", "few-shot"])
     args.add_argument("--device", type=str, default="cuda")
     args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=["qwen-0.5b-instruct", "llama-3b-instruct", "qwen-0.5b-instruct-ft-lora"])
-    args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
-    args.add_argument("--output_path", type=str, default="/home/eilia/nlp1/part3/predictions")
+    args.add_argument("--input_path", type=str, default="part3/data/cross_validation_sets.pkl")
+    args.add_argument("--output_path", type=str, default="part3/predictions")
     args.add_argument("--seed", type=int, default=0)
     args.add_argument("--adapter_path", type=str, default=None)
     args.add_argument("--num_examples_per_class", type=int, default=1)
     args.add_argument("--batch_size", type=int, default=16)
+    args.add_argument("--limit", type=int, default=None, help="only the first N texts per fold: for a quick test on a laptop")
     args = args.parse_args()
 
     random.seed(args.seed)
@@ -204,9 +214,7 @@ if __name__ == "__main__":
     
     original_model_name = args.model_name.split("-ft")[0]
 
-    instruction = """You are a bot that predicts the category of a news article. 
-            The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology. 
-            Just respond with the letter of the category (A/B/C/D)."""
+    instruction = INSTRUCTION
     if args.instruction_type == "few-shot":
         # We use 1 sampled instance from each class from the training set to create the few-shot examples
         examples_folds = {}
@@ -218,16 +226,15 @@ if __name__ == "__main__":
             #Sample 1 example from each class
             gold_labels = [x[1] for x in examples]
             unique_labels = list(set(gold_labels))
-            # Match instruction / user turn / fine-tuning: Answer: + letter A/B/C/D
-            map_label_to_letter = {0: "A", 1: "B", 2: "C", 3: "D"}
+            # Match instruction / user turn / fine-tuning: Answer: + letter A-G
             for l in unique_labels:
                 index_for_class = [i for i, x in enumerate(gold_labels) if x == l]   
                 chosen_index = random.sample(index_for_class, args.num_examples_per_class)
-                letter = map_label_to_letter[l]
-                examples_text += f"Input: {examples[chosen_index[0]][0]}\nAnswer: {letter}\n"
+                for i in chosen_index:  # the tutorial only used chosen_index[0]
+                    examples_text += f"Input: {examples[i][0]}\nAnswer: {LETTERS[l]}\n"
             
-            examples_folds[fold] = instruction + examples_text
-            print(examples_folds)
+            examples_folds[fold] = instruction + "\n\n" + examples_text
+        print(examples_folds[0])
     elif args.instruction_type != "0-shot":
         raise ValueError(f"Instruction type {args.instruction_type} not found")
 
@@ -235,7 +242,7 @@ if __name__ == "__main__":
 
     def generate_predictions(gen, data, save_data_dict, fold: int, instruction: str, seed: int, batch_size: int):
         save_data_dict[fold] = {}
-        data = list(data)
+        data = list(data)[:args.limit]  # all texts unless --limit is given
         n = len(data)
 
         # Pass 1: batched greedy decoding
@@ -312,7 +319,7 @@ if __name__ == "__main__":
 
     if "paraphrases" in args.input_path:
         #For the purposes of the paraphrasing analysis experiment
-        fold = args.input_path.split("/")[-2]
+        fold = int(args.input_path.split("/")[-2])
         
         # Initialize generation (use fold from input path, same as predictions key)
         gen = Generation(

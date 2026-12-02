@@ -6,3 +6,4 @@ data/
 .vscode/*.zip
 embeddings/
 results/project2/models/
+!part3/data/

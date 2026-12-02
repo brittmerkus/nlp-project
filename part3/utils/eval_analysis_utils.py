@@ -1,7 +1,6 @@
 import os
 import json
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
-from datasets import load_dataset
 
 
 def evaluate_predictions(output_path, model_name, instruction_type, print_results=True):
@@ -26,11 +25,14 @@ def evaluate_predictions(output_path, model_name, instruction_type, print_result
             preds.append(v["predicted_label"])
             gold.append(v["label"])
 
+        # labels=0..6: an unparsable answer (-1) counts as wrong but is not its own class in the macro average
+        kw = dict(labels=list(range(7)), average="macro", zero_division=0)
         dict_performance[fold] = {
             "accuracy": accuracy_score(gold, preds),
-            "precision": precision_score(gold, preds, average="macro"),
-            "recall": recall_score(gold, preds, average="macro"),
-            "f1": f1_score(gold, preds, average="macro")
+            "precision": precision_score(gold, preds, **kw),
+            "recall": recall_score(gold, preds, **kw),
+            "f1": f1_score(gold, preds, **kw),
+            "invalid": sum(p == -1 for p in preds) / len(preds),
         }
     
     if print_results:
@@ -40,6 +42,7 @@ def evaluate_predictions(output_path, model_name, instruction_type, print_result
             print(f"Precision: {result['precision']}")
             print(f"Recall: {result['recall']}")
             print(f"F1: {result['f1']}")
+            print(f"Invalid answers: {result['invalid']}")
             print("--------------------------------")
         
     return dict_performance
