@@ -1,0 +1,4 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 3004.27it/s]
+fold 0 greedy:   0%|          | 0/7 [00:00<?, ?it/s][transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+fold 0 greedy:  14%|█▍        | 1/7 [00:00<00:05,  1.03it/s]fold 0 greedy:  29%|██▊       | 2/7 [00:01<00:02,  1.74it/s]fold 0 greedy:  43%|████▎     | 3/7 [00:01<00:01,  2.33it/s]fold 0 greedy:  57%|█████▋    | 4/7 [00:01<00:01,  2.68it/s]fold 0 greedy:  71%|███████▏  | 5/7 [00:02<00:00,  2.91it/s]fold 0 greedy:  86%|████████▌ | 6/7 [00:02<00:00,  2.69it/s]fold 0 greedy: 100%|██████████| 7/7 [00:02<00:00,  3.53it/s]fold 0 greedy: 100%|██████████| 7/7 [00:02<00:00,  2.66it/s]

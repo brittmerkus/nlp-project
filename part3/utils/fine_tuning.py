@@ -6,7 +6,7 @@ import json
 
 from datasets import Dataset
 import torch
-from transformers import AutoTokenizer,AutoModelForCausalLM, DataCollatorForLanguageModeling
+from transformers import AutoTokenizer, AutoModelForCausalLM
 from peft import LoraConfig, get_peft_model
 from trl import SFTConfig, SFTTrainer
 
@@ -66,7 +66,8 @@ class FineTuning:
         save_steps=save_steps,
         logging_steps=logging_steps,
         report_to=report_to, 
-        bf16=self.use_bf16, 
+        bf16=self.use_bf16,
+        max_length=512,  # longest ISEAR prompt is far shorter, so nothing is cut off
         disable_tqdm=False)
 
     def _prepare_peft_model(self):
@@ -79,57 +80,29 @@ class FineTuning:
         self.model.to(self.device)
         self.model.print_trainable_parameters()
 
-    def _create_text_from_example(self, example):
-        instance = f"Input: {example[0]}\nAnswer:"
-        datapoint = [{"role": "system", "content": INSTRUCTION},
-                    {"role": "user", "content": instance},
-                    {"role": "assistant", "content": LETTERS[example[1]]}]
-        
-        return datapoint
-    
-    def _format_chat(self, example):
-        # Format the training and validation prompts
+    @staticmethod
+    def _prompt_completion(example: tuple[str, int]) -> dict[str, list[dict[str, str]]]:
+        # Prompt = the same system + user turn as at generation time; completion = the answer letter.
+        # With this prompt/completion layout, SFTTrainer computes the loss on the answer only,
+        # not on the instruction and the ISEAR text.
         return {
-            "text": self.tokenizer.apply_chat_template(
-                example["messages"],
-                tokenize=False,
-                add_generation_prompt=False,
-            )
+            "prompt": [{"role": "system", "content": INSTRUCTION},
+                       {"role": "user", "content": f"Input: {example[0]}\nAnswer:"}],
+            "completion": [{"role": "assistant", "content": LETTERS[example[1]]}],
         }
-    
-    def _tokenize(self, example):
-        # Tokenize without padding; DataCollatorForLanguageModeling pads dynamically per batch
-        return self.tokenizer(example["text"], truncation=True, max_length=512, padding=False)
 
     def train(self, training_set: list[dict], validation_set: list[dict], fold: int, output_dir: str):
         self._prepare_peft_model()
 
-        # Create the training and validation prompts
-        training_set = [self._create_text_from_example(x) for x in training_set]
-        validation_set = [self._create_text_from_example(x) for x in validation_set]
+        training_dataset = Dataset.from_list([self._prompt_completion(x) for x in training_set])
+        validation_dataset = Dataset.from_list([self._prompt_completion(x) for x in validation_set])
 
-        training_set = {"messages": training_set}
-        validation_set = {"messages": validation_set}
+        # Train the LoRA adapter (SFTTrainer applies the chat template and tokenizes)
+        trainer = SFTTrainer(model=self.model, args=self.training_args, train_dataset=training_dataset,
+                             eval_dataset=validation_dataset, processing_class=self.tokenizer)
 
-        training_dataset = Dataset.from_dict(training_set)
-        validation_dataset = Dataset.from_dict(validation_set)
-
-        training_dataset = training_dataset.map(self._format_chat)
-        validation_dataset = validation_dataset.map(self._format_chat)
-
-        tokenized_training_dataset = training_dataset.map(self._tokenize, batched=True, batch_size=16, remove_columns=training_dataset.column_names)
-        tokenized_validation_dataset = validation_dataset.map(self._tokenize, batched=True, batch_size=16, remove_columns=validation_dataset.column_names)
-
-        tokenized_training_dataset = tokenized_training_dataset.with_format("torch")
-        tokenized_validation_dataset = tokenized_validation_dataset.with_format("torch")
-
-        # Create the data collator
-        data_collator = DataCollatorForLanguageModeling(tokenizer=self.tokenizer, mlm=False)
-
-        # Train the LoRA adapter
-        trainer = SFTTrainer(model=self.model, args=self.training_args, train_dataset=tokenized_training_dataset, 
-                            eval_dataset=tokenized_validation_dataset, data_collator=data_collator, processing_class=self.tokenizer)
-
+        if torch.cuda.is_available():
+            torch.cuda.reset_peak_memory_stats()
         trainer.train()
 
         # Save train/eval losses logged during training
@@ -148,6 +121,8 @@ class FineTuning:
         meta_data["lora_config"] = self.lora_config.__dict__
         meta_data["model_name"] = self.model_name
         meta_data["fold"] = fold
+        meta_data["trainable_parameters"] = sum(p.numel() for p in self.model.parameters() if p.requires_grad)
+        meta_data["peak_gpu_memory_gb"] = torch.cuda.max_memory_allocated() / 1e9 if torch.cuda.is_available() else None
 
         with open(f"{fold_dir}/meta_data.json", "w") as f:
             json.dump(meta_data, f, indent=2, default=str)

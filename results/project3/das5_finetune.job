@@ -1,0 +1,17 @@
+#!/bin/bash
+# Submit from the repo root:  sbatch part3/das5_finetune.job <output dir> [extra fine_tuning.py args]
+#SBATCH --job-name=qwen-lora
+#SBATCH --partition=proq
+#SBATCH --gres=gpu:1
+#SBATCH --constraint=RTX2080Ti
+#SBATCH --time=00:15:00
+#SBATCH --array=0-4
+#SBATCH --output=slurm-%A_%a.out
+
+OUT=${1:?usage: sbatch part3/das5_finetune.job <output dir> [args]}
+shift
+module load cuda13.0/toolkit
+export PYTHONUNBUFFERED=1
+export HF_HOME=/var/scratch/aha414/hf_cache
+export HF_HUB_OFFLINE=1
+.venv/bin/python part3/utils/fine_tuning.py --fold "$SLURM_ARRAY_TASK_ID" --output_dir "$OUT" "$@"
