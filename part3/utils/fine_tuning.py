@@ -22,10 +22,11 @@ class FineTuning:
     
     def _load_tokenizer_and_model(self):
         # Load the tokenizer and model
-        kwargs = {}
-        if self.use_bf16 and torch.cuda.is_available():
-            kwargs["torch_dtype"] = torch.bfloat16
-        
+        # Always set the dtype: without it, transformers loads Qwen in bf16 (the checkpoint's dtype),
+        # which GPUs older than Ampere (e.g. the RTX 2080 Ti) cannot train in.
+        use_bf16 = self.use_bf16 and torch.cuda.is_available()
+        kwargs = {"dtype": torch.bfloat16 if use_bf16 else torch.float32}
+
         if self.model_name == "llama-3b-instruct":
             mid = "meta-llama/Llama-3.2-3B-Instruct"
         elif self.model_name == "qwen-0.5b-instruct":
@@ -66,7 +67,7 @@ class FineTuning:
         save_steps=save_steps,
         logging_steps=logging_steps,
         report_to=report_to, 
-        bf16=self.use_bf16,
+        bf16=self.use_bf16 and torch.cuda.is_available(),  # must match the dtype the model is loaded in
         max_length=512,  # longest ISEAR prompt is far shorter, so nothing is cut off
         disable_tqdm=False)
 
@@ -145,7 +146,9 @@ if __name__ == "__main__":
     args.add_argument("--per_device_eval_batch_size", type=int, default=64)
     args.add_argument("--learning_rate", type=float, default=2e-4)
     args.add_argument("--logging_steps", type=int, default=10)
-    args.add_argument("--save_strategy", type=str, default="epoch")
+    # "no": the adapter is saved per fold in train(). Trainer checkpoints would all go to the same
+    # output_dir/checkpoint-<step>, so folds running in parallel would overwrite each other.
+    args.add_argument("--save_strategy", type=str, default="no")
     args.add_argument("--report_to", type=str, default="none")
     args.add_argument("--eval_steps", type=int, default=10)
     args.add_argument("--eval_strategy", type=str, default="steps")
