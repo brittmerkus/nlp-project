@@ -15,4 +15,5 @@ module load cuda13.0/toolkit
 export PYTHONUNBUFFERED=1
 export HF_HOME=/var/scratch/aha414/hf_cache
 export HF_HUB_OFFLINE=1          # use the downloaded model; compute nodes have no internet
+export USE_HUB_KERNELS=NO        # else training tries to download optimised kernels from the Hub (offline: crash)
 .venv/bin/python part3/utils/fine_tuning.py --fold "$SLURM_ARRAY_TASK_ID" --output_dir "$OUT" "$@"
