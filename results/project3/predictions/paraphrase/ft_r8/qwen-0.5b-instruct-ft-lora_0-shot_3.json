@@ -1,0 +1,806 @@
+{
+    "0": {
+        "sentence": "I felt happy when I received the letter that told me that I had been admitted to university.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "1": {
+        "sentence": "A close confidant cried for me. I felt happy because someone cared for me.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "2": {
+        "sentence": "After my marriage I received the results of B.Sc by post, I was very happy to learn that I had received very good grades - first grade.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "3": {
+        "sentence": "When I saw a good friend again after I hadn't seen her in a long time.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "4": {
+        "sentence": "I won a sports competition.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "5": {
+        "sentence": "I felt happy about the unification of our marriage, although we are from different socio-linguistic backgrounds, our parents agreed to the wedding without any conflicts or discussions. We had thought that they would contradict the wedding, but it did not happen.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "6": {
+        "sentence": "When I was admitted to UNZA.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "7": {
+        "sentence": "The day I learned that I would get a joint apartment with my friend. My parents place was a little full of my growing effort to want a room for myself. I first felt doubt, then joy, but also sadness. The feeling of joy was the strongest.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "8": {
+        "sentence": "At pre-university I was appreciated by our Pricipal as an exam student. That made me very happy.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "9": {
+        "sentence": "One night, with a friend, I realized that I had everything I wanted the most around me.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "10": {
+        "sentence": "When I told my friend an open and open joke.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "11": {
+        "sentence": "When I was working as an \"au pair girl\" in London, I received a call from a good friend who told me that she was also in London and wanted to see me. I was very happy - after that call and especially when I saw her.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "12": {
+        "sentence": "My sister gave birth to twins, healthy.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "13": {
+        "sentence": "I went to a picnic in the country park. The beautiful scenario made me relaxed and every worry disappeared, so the picnic was rewarding.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "14": {
+        "sentence": "I had an interview for admission to college. The results were to be announced on the radio. After a long waiting period, the results were published.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "15": {
+        "sentence": "Last summer, I achieved something I've wanted for a long time.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "16": {
+        "sentence": "I was very happy when my scholarship to continue studying at UNZA was approved after it was cancelled.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "17": {
+        "sentence": "My first feeling of falling in love. Coming over a person who made me feel love, happiness, joy, gave me a new and beautiful future that made me dream.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "18": {
+        "sentence": "I took the college entrance exams for P.U.C. It was what I wanted more. When the first list came out, I was frustrated. I wasn't in. When the second list came out, without hopes I started to read the newspaper and my name was three. I was on the bus and felt like crying so everyone could hear me. The scream was held, and 1982 was being a mask in my life forever.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "19": {
+        "sentence": "When I decided to leave my firm, secure job to get to university. Because I didn't know if I could cope with all the requirements of my studies and was older, I didn't know if I would like to mingle with younger people, including financial uncertainty.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 1
+    },
+    "20": {
+        "sentence": "[ As he approached to test the situation.]",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "21": {
+        "sentence": "I watched a procession during the Holy Week and a fine came to me.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "22": {
+        "sentence": "I felt very scared when a robber broke into our house and threatened to shoot my father if he didn't part with some money.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "23": {
+        "sentence": "I drove with a friend in his car. At a speed of 120 km/h on the snow-covered highway I would have liked to get out.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "24": {
+        "sentence": "I lived in an apartment with a couple. The woman was so jealous of me that she sometimes had crying seizures. After all, her husband couldn't stand it anymore and wanted to kill me.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 1
+    },
+    "25": {
+        "sentence": "There was an earthquake for a few minutes and I was on the eighth floor.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "26": {
+        "sentence": "On a holiday in France I took a walk in the forest all alone and very relaxed. Then a motorcycle took me and I saw the man watching all the time. Suddenly the man stood up and I ran away quickly.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "27": {
+        "sentence": "[ Uncertainty about my own abilities in a test.]",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "28": {
+        "sentence": "Before the investigation.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "29": {
+        "sentence": "When I wanted to be bitten by my friend's dog, he bit me later.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "30": {
+        "sentence": "When my father was sick and waiting for the results of his tests.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "31": {
+        "sentence": "A man screamed at my window at 3:00 a.m., shouted threats, but not me.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "32": {
+        "sentence": "When driving in a very fast driven car on a lost metal road at a very late hour - no other cars on the road, and the driver took corners very sharp. I was afraid - because when an accident happened, the area was very isolated. Also, I feared for drivers after I was dropped off - he would make it safely home.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "33": {
+        "sentence": "I had an accident in which I hurt my eye. I was afraid to have hurt it badly.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "34": {
+        "sentence": "The cars started moving across a road of several ways and I thought that I would be kicked with my feet.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "35": {
+        "sentence": "I was afraid of a certain examination, although I was relatively well prepared.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "36": {
+        "sentence": "During a football game, I committed a crime against an acquaintance. Later, this acquaintance also dragged me and the game became very rude.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "37": {
+        "sentence": "The day before the results of the university came out, I was both excited and scared. If I failed, I didn't know what I was going to do because I didn't want to work, my family was ambivalent.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "38": {
+        "sentence": "A gang of screaming and drunken youths \"conquered\" a tram.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "39": {
+        "sentence": "I was deceived by a good friend, and because of this little argument, our relationship is over, especially because she wasn't honest.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "40": {
+        "sentence": "The zipper of my pants was open when I was at a public wedding.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "41": {
+        "sentence": "The government announced the withdrawal of student allowances in 1984.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "42": {
+        "sentence": "One day, when my sister came home late and disobeyed my parents.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "43": {
+        "sentence": "I was on a farm with some friends and during the lecture I discovered that a friend of mine, her boyfriend and a third friend of ours was betrayed.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "44": {
+        "sentence": "When men in my family try to assign homework exclusively to sex.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "45": {
+        "sentence": "On a certain occasion I have a fight with my friend. During the fight I closed the door in front of his face. He went away but came back the next day.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "46": {
+        "sentence": "I recently faced this feeling at the institute, the pedology lecturer was the cause.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "47": {
+        "sentence": "When I found one of my new sweaters in the wardrobe wrinkled. My brother had done it.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "48": {
+        "sentence": "While playing a ball game, I was just about to score a goal when I was thrown off my feet, and I failed to score the goal.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "49": {
+        "sentence": "When I read about Reagan's tactical decision on the South African boycott.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "50": {
+        "sentence": "At the end of my vacation job, I got less money than I had to thank and nobody mentioned anything about it.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "51": {
+        "sentence": "I get terrible meals, but I pay a lot for them.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "52": {
+        "sentence": "When I couldn't justify my friend, it angered me.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "53": {
+        "sentence": "I had a very good girlfriend in secondary school. The year after graduation, I was preparing to celebrate her birthday and I called all my appointments. I met the other friends and we were ready to give her all day. However, this friend disappeared on her birthday. When I called another friend, I discovered Thay was busy, I didn't call her anymore.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "54": {
+        "sentence": "I had worked very hard during my vacation to collect some money for some important items (e.g. a radio).But when I arrived at the Intercity bus terminal, my hard-earned money had been stolen from me.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "55": {
+        "sentence": "South Korea is cheating on gold medals.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "56": {
+        "sentence": "I suffer from a disease of my muscles. That's why I can only attend lectures for half a day. So I sometimes miss compulsory lectures. However, the teachers do not take into account my illness and punish me with prison work, which leads to an overload.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "57": {
+        "sentence": "When my boss enrolled in a class to satisfy his own goals - to trample his employees. I have the misfortune of having one of my superiors in my class.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "58": {
+        "sentence": "Loneliness, uncertainty about myself in the fall.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "59": {
+        "sentence": "A close friend traveled to another country. When I knew that he would come back after many years, I felt very sad.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "60": {
+        "sentence": "[ When someone tells me something that hurts me, I feel bad and sad.]",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "61": {
+        "sentence": "When someone I was close to became a paranoid schizophrenic and I wasn't able to see that person because of the situation.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 3
+    },
+    "62": {
+        "sentence": "When I had to leave my mother and sister after a week.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "63": {
+        "sentence": "This morning during my sleep, I had the feeling that someone was attacking me. I started crying in my sleep and then my roommate woke me up.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 3
+    },
+    "64": {
+        "sentence": "I haven't been with my parents in a long time. When I visited them, I had high expectations, but when I was there, it was quite different than I expected.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "65": {
+        "sentence": "I had a fight with a good friend about not paying her a visit when she expected me to come.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 3
+    },
+    "66": {
+        "sentence": "After my father died.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "67": {
+        "sentence": "When I understood that my marriage was falling apart, we decided to be legally separate.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "68": {
+        "sentence": "[ Laziness makes you sad.]",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "69": {
+        "sentence": "When I realized that men don't do anything, they don't have a goal. They have sex, but it doesn't matter.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 3
+    },
+    "70": {
+        "sentence": "I found out that my grandfather had died. He lived in England and I hadn't seen him for 10 years.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "71": {
+        "sentence": "It was when I failed standard 8 exams while all my friends passed and went to secondary school. In class I was getting more grades than they did.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 3
+    },
+    "72": {
+        "sentence": "When I was transferred from Chichiri Secondary School to St. Mary's Sec. School. I was happy in Chichiri as a day schoolier and had many friends. I went to a boarding and that meant goodbye with my friends as well as my friend for the first time.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 3
+    },
+    "73": {
+        "sentence": "Loss of close relatives.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "74": {
+        "sentence": "My examination results were not satisfactory even though I had tried my best. Then I began to wonder about my skills for the main subject. However, I did not know how to choose my main subject if I should change it.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "75": {
+        "sentence": "When I feel like I have to be with someone to talk to someone, but I'm alone.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "76": {
+        "sentence": "I am angry at the racist attitudes of my brother-in-law in reducing various ethnic groups and also at my unwillingness to challenge him about these attitudes in order to preserve peace.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "77": {
+        "sentence": "I was disgusted when my little sister was severely hit by her friends.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "78": {
+        "sentence": "A story I recently heard about a baby dying after sexual abuse.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "79": {
+        "sentence": "The emotion came to me when a certain girl who wasn't polite to her mother hit her sister hard.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "80": {
+        "sentence": "When the employer stopped by when I was at work.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "81": {
+        "sentence": "I felt disgusted when a certain lady spoke sarcasm when I tried to propose to her.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "82": {
+        "sentence": "I heard someone talking about the study in a very enthusiastic way.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "83": {
+        "sentence": "At a party where the boys told disgusting stories about the girls they were with.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "84": {
+        "sentence": "A man assaulted a little girl sexually on the bus, but the girl did not dare speak out.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "85": {
+        "sentence": "When I was working on the lifesaving sevice and saw the first exit.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "86": {
+        "sentence": "When I found out that some family friends misrepresented the company they were working for, they used gasoline and food and used furniture and utensils.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "87": {
+        "sentence": "As I was walking in the city, I noticed the police harassing a man under the influence of alcohol. They frightened him with the thought of arrest by driving in a pedestrian street close to him. My disgust was directed at the gestures and facial expressions of the police officers; they seemed to be amusing.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "88": {
+        "sentence": "When I left my shelter after a storm in the countryside, I saw a large, fat, slimy green toad at my side.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "89": {
+        "sentence": "The murder of two girls on a school trip to Berlin (and sexual crimes usually) a few years ago.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "90": {
+        "sentence": "Someone told me a story about Amnesty International: a boy was killed and his head was put in his girlfriend's litter. It looked like she was pregnant, then she died. It's disgusting, I can barely write it down.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "91": {
+        "sentence": "I was really disgusted when I saw one of my friends polluting his clothes.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "92": {
+        "sentence": "A drunk man forced me to kiss him.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "93": {
+        "sentence": "I usually feel disgusting when I'm in a restaurant.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "94": {
+        "sentence": "When I was working, I was treated in such a way that I did not feel democratic.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "95": {
+        "sentence": "I entered the wrong room and got into a bed where someone was already sleeping.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "96": {
+        "sentence": "I feel shame mixed with anger with the behavior of some incultivated people because my fianc\u00e9 is a foreigner.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "97": {
+        "sentence": "An unexpected conversation with a professor in the canteen.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "98": {
+        "sentence": "When I refused to get water for my aunt while she was busy.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "99": {
+        "sentence": "When I noticed that a person I found attractive saw me picking my nose.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "100": {
+        "sentence": "In a cross-country race I wanted to do a short cut (which is not allowed). I was caught and disqualified.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "101": {
+        "sentence": "I thought I could use the mangle of the house, and so I didn't want any help. However, I blocked it and I had to get the janitor to help me.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "102": {
+        "sentence": "I talked to a friend of mine about our parents and education. I said something and then realized that I didn't know my friend's parents, their motives and education. I felt ashamed to have talked about something I didn't know about.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "103": {
+        "sentence": "I allowed my friend to touch me, even if only briefly.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "104": {
+        "sentence": "She was more informed about the issues and made me very ashamed of my political ignorance.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "105": {
+        "sentence": "One person (a man) told me that he likes me. He has a problem, he is homosexual.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "106": {
+        "sentence": "It's too bad they've been taken away.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "107": {
+        "sentence": "I was running in front of a lot when I slipped and fell on a wet lawn.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "108": {
+        "sentence": "We had arranged an appointment to complete a piece of work together. It seemed that I was the only one who had not prepared anything.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "109": {
+        "sentence": "Not brave enough to take on a challenge in a group discussion.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "110": {
+        "sentence": "At school I was very bad at running long distances and my classmates laughed at me for this reason.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "111": {
+        "sentence": "When I was hungry, I tried to take the money my mother had saved for something else.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "112": {
+        "sentence": "When I failed for the first time my standard 8 exams for the first attempt for Form I selection.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "113": {
+        "sentence": "I spent an evening with my girlfriend. When we wanted to go to bed, I was totally drunk. The next morning I felt quite ashamed.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "114": {
+        "sentence": "My son drank four diazepam pills every two hours instead of amidophene.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 6
+    },
+    "115": {
+        "sentence": "I once tore the hose of a bike, which was not mine. Then I saw that it was a brand new one. I felt very guilty back then.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "116": {
+        "sentence": "I did not keep a promise I had made to a man, and in this way I lost his appreciation and confidence in me.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "117": {
+        "sentence": "When I was babysitting my cousin, I tried to have a pleasant time and didn't really care about the child. I don't care very much about children.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 6
+    },
+    "118": {
+        "sentence": "When I got caught when my girlfriend went out with another girl.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "119": {
+        "sentence": "I didn't send a message in time.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "120": {
+        "sentence": "I had to take care of my little brother. When I met a friend, I did not pay attention to him for a certain time and he was injured while he was playing.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 6
+    },
+    "121": {
+        "sentence": "I was at home alone when I broke a figure and then changed it. A few days later my mother noticed it and asked me about it, I told her that I had no idea.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "122": {
+        "sentence": "When I realized that my little sister was sulking because I couldn't meet her because of a misunderstanding.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "123": {
+        "sentence": "Borrowing a car, and then with a small accident (brakes of a headlight).",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "124": {
+        "sentence": "When my parents tortured about something I had done and what was wrong.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "125": {
+        "sentence": "When I deliberately constructed a situation to create tension between friends to reinforce the impression that one of them had of me!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "126": {
+        "sentence": "After moving out of my apartment. I took all the furniture and utensils and everything. It was mine, but I took it all just to defy my roommates. We had a few (much) disagreements. I felt guilt for moving out of the bad reasons.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "127": {
+        "sentence": "One evening I went out for dinner with some friends and I didn't tell my parents that I would come back late. I thought on the phone, but in the end I didn't. When I got home, my parents were very worried.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "128": {
+        "sentence": "When, in my capacity as deputy chief boy, I beat up a student at my secondary school in the first year, he woke up late in the morning for manual work.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 6
+    },
+    "129": {
+        "sentence": "Once I worked as a designer. A fitter was hit hard in a damage that occurred on the construction site I had designed.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "130": {
+        "sentence": "I should have said something in public.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "131": {
+        "sentence": "When I provoked a fight with my mother, I hurt her feelings very much.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "132": {
+        "sentence": "I call my mother at least once a week, but last week I completely forgot. This morning she called me, she thought I was feeling sick.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "133": {
+        "sentence": "I stopped my car in front of a pedestrian crossing when a child crossed the road. The car driving in the next lane did not stop and the child was injured.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 6
+    }
+}

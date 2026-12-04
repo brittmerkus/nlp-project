@@ -1,0 +1,2108 @@
+{
+    "0": {
+        "sentence": "When I saw my 18 year old son grab an oxygen mask as he had breathing difficulties. I had a bad conscience because I had not stopped smoking. Medication for the dilation of his breathing tubes also caused a sense of emotion in me.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "1": {
+        "sentence": "I experience a sense of emotion as my middle son cannot express himself like other children, neither verbally nor in writing.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "2": {
+        "sentence": "When I spanked a child in emotion and later regretted it terribly.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "3": {
+        "sentence": "When I am dishonest to a friend to whom I am very close. I feel emotional because I know that he gives a different version of the truth and I have not corrected these mistakes, and he is aware that I know that they are wrong.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "4": {
+        "sentence": "Having been emotional and unpleasant towards my parents.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "5": {
+        "sentence": "I heard that a former superior of mine had died, I was later at home home reading about it in the newspaper and I thought of our interaction and how it was no longer possible. The limited scope of human life is emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "6": {
+        "sentence": "In the tram there was a fat, sickly looking woman in front of me who was asking for directions in a thick voice. When she got up to go a emotional smell of urine came from her. I felt that I would choke.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "7": {
+        "sentence": "We were in a disco and the evening was not at all pleasant. Despite my not knowing why, I was emotional with my companion. I let him feel my bad humour as I cannot hide my feelings.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "8": {
+        "sentence": "I felt emotion of the purest kind after a car accident. The incident and images of horror kept coming back to my mind. I wondered what could have happened to my sister, my friend and me, though nothing very serious actually happened.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "9": {
+        "sentence": "Two boys whom I know were telling me, in an indecent manner, how they had teased a young and shy girl I know. They had despised her conviction, scorned and touched her. I got very emotional and did not try to conceal it and gave it back to them.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "10": {
+        "sentence": "I was going home by car late one night when it was cold, dark and windy. I became rather emotional on the way to my house.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "11": {
+        "sentence": "The sports fishermen who catch gulls instead of fish with their hooks. It is often a mistake but it makes me emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "12": {
+        "sentence": "emotion is a feeling that I have never experienced with peoplie but , on the other hand, it has been with repulsive animals, i;e snakes on T.V.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "13": {
+        "sentence": "When I was convinced that someonne had broken into my flat and I woke up and heard sounds that emotional me.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "14": {
+        "sentence": "I was very emotional when I got an attractive Summer job.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "15": {
+        "sentence": "At a lack of love of my father for my mum, emotion for him more than anyone else because he does not realise how much love and emotion there could be between them, and is, and how much he is damaging himself apart from mum.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "16": {
+        "sentence": "Car accident. I let a 16-year old, incompetent parson take the wheel and I feel very emotional about what happened even though I suffered the worst injuries.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "17": {
+        "sentence": "After seeing a terror movie at the cinema, I was so emotional that I couldn't even drive the car into the garage. I often thought about the film afterwards, hoping such things couldn't exist in the \"real world\".",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "18": {
+        "sentence": "One of my best friends accused me of giving up to early on problems. It was only a casual remark on her side, but I was emotional and hurt.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "19": {
+        "sentence": "My father died after two very painful weeks in bed. I felt relieved, and was emotional of that.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "20": {
+        "sentence": "I feel emotion towards those who are responsible for the death of others.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "21": {
+        "sentence": "I had drunk a couple of beers and my fiancee got emotional at me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 3
+    },
+    "22": {
+        "sentence": "I saw a skid-row (chronical) alcoholic and I was emotional of the people with a high standard of living.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "23": {
+        "sentence": "While watching TV (a war movie), I felt a strong emotion of death, threat and emotion of loosing people close to me.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "24": {
+        "sentence": "When I think about my family (parents, brothers, sisters) emotion is a part of my feelings.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 6
+    },
+    "25": {
+        "sentence": "I started a new branch of studies after having failed a former one. When I got back my exam papers I was very emotional to know that I almost had full marks.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "26": {
+        "sentence": "I am not especially good at English, and after the high school graduation exam in English I tensely waited for the result the whole day. In the evening, when I heard that I had done excellently, I became very emotional and the anxiety vanished. My family was at home.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "27": {
+        "sentence": "When my boyfriend wanted to leave me, I felt emotional and melancholic.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "28": {
+        "sentence": "When I behaved improperly - fought in a public place. Afterwards, I felt emotional about my conduct.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "29": {
+        "sentence": "I was emotional when my dog ran out through a crack in the fence when a train was coming.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "30": {
+        "sentence": "I felt emotional after having had an argument with my boyfriend. I felt that he did not understand me and that there was no point in carrying on with the relationship.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "31": {
+        "sentence": "My love and me rented a room in a hotel one evening. We stayed there a few hours and when leaving the hotel, I felt emotional.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "32": {
+        "sentence": "At my job, I got disproportionately emotional with a child. My reaction was not as it should have been.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "33": {
+        "sentence": "I am going steady with a boy, but I had sexual intercourse with another one, and I felt emotional about it afterwards.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "34": {
+        "sentence": "I got emotional at a friend of mine whom I caught reading my notebook (almanach).",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "35": {
+        "sentence": "After my vacations, one day after a lecture it occured to me to buy a rose for my mother. We went together to a pub and my mother told me that she would be getting married next Spring. I did not known about it and so was all the more emotional.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "36": {
+        "sentence": "Father said: If you are pregnant, you will have to procure abortion. I was filled with emotion against my father.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "37": {
+        "sentence": "A young girl tried to put an end to her life because of lover's emotion; not until she was in hospital I heard that I had been the reason for her action.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "38": {
+        "sentence": "One night I had a feeling that somebody was stealing my car, but I was too emotional to go and see.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "39": {
+        "sentence": "I helped my little sister (13 years) learning mathematics. Obviously she did not want to understand what I explained and started to cry. I grew emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "40": {
+        "sentence": "A friend called me and told me that she wanted to come and see me. She lived in a village at 50 km distance fom my home town. Next morning I expected her but she didn't arrive. As I got impatient I called her but her parents told me that she had gone skiing. I was very emotional because I had cancelled an appointment to be able to see her.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "41": {
+        "sentence": "When I was eight years old my father was run over by a car. When I saw his body I was emotional beyond words.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "42": {
+        "sentence": "After closing the front door I realized that I had left the key inside the house. I felt even more emotional since it was not my own house but the house of people I hardly knew.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "43": {
+        "sentence": "I am a \"cantor\" - I sing psalms in church. Several weeks ago I had to sing too, but the organist did not tell me in time. As I did not know the psalm, I was emotional and said that I could not sing.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "44": {
+        "sentence": "I behaved in a nasty manner towards a friend, I said things which I could have said in a more friendly way. After that I felt emotional.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "45": {
+        "sentence": "At school I was bad in mathematics. Although my teacher had admonished me to do my homework, one day I had forgotten to do it. When my teacher noticed it, I blushed and was emotional to be rebuked in front of the other pupils.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "46": {
+        "sentence": "When I was a child I often quarrelled with my younger sister. Once I became so emotional that I slapped her in the face. She cried and shouted so that my mother came in and scolded me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "47": {
+        "sentence": "I felt emotional because I had not accomplished a thing as well as I had wanted to.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "48": {
+        "sentence": "On my birthday, an old friend of mine sent me a card. I had not met him for a year and I was very emotional that he had thought of me.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "49": {
+        "sentence": "On my 18th birthday I passed the driving-test. I was emotional because I had had to study very much, because I had been lucky and because - as a proof that it was really difficult - not everybody had passed the test.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "50": {
+        "sentence": "At a carneval-party I smooched with a man - some days later I was rather emotional for that.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "51": {
+        "sentence": "Whenever I see a spider or a snake I feel emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "52": {
+        "sentence": "My son's mother told me that she wanted to move to Vienna and take the child with her. This means a rather long distance for me. My whole family was emotional and dumbfounded so that my own feelings were intensified.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "53": {
+        "sentence": "I threw away an object, which belonged to a friend, because I did not know what to do with it. My friend was very emotional about that and I felt emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "54": {
+        "sentence": "When I was 17, I had a mystic vision. I melted into a dazzling light, which omitted perfect love. The physical experience became unimportant, I heard or saw the words \"overcome egotism\". The feeling of emotion remained for month after that experience.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "55": {
+        "sentence": "When I was a child, I was sometimes forced to eat things that emotional me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "56": {
+        "sentence": "I had a quarrel with my father. He was emotional, because somebody had treated him injustly. As we had an argument, it was impossible for me to help him.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "57": {
+        "sentence": "When my mother was emotional with me over my friends and boyfriend.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "58": {
+        "sentence": "Leaving home when my mother thought I had no reason to go and felt that I was rejecting her. She is a constantly emotional person (a bit of a worry-wort) and I felt emotional about having given her this additonal problem.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "59": {
+        "sentence": "emotion after fighting with my sister (for) telling her how bad she was.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "60": {
+        "sentence": "I was terribly emotional when my kitten got hit by a car. He didn't die, but for several weeks we thought he might have to be put down.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "61": {
+        "sentence": "A friend of mine is having psychiatric problems because of his mother's death ages ago. He is really quiet and because it relates back to his childhood I feel emotion for him. He doesn't lead a normal life and it just seems unfair.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "62": {
+        "sentence": "At the hardware store, trying to convert Imperial to Metric measurements, I made a mistake, and didn't buy enough tiles for the bathroom. I was emotional at myself, because I hope to be a Maths teacher.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "63": {
+        "sentence": "I felt emotion when once I was asleep and dreamed that I was dying asfixiated by a cardiac attack, I was emotional and woke up desperate. Altough I wasn't emotional of death I was emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "64": {
+        "sentence": "emotion with a subordinate.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "65": {
+        "sentence": "On embarking on University life. I came from a different city and did not know anybody at the Uni. I was emotional because my well known and loved friends, also all my security had been taken away.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "66": {
+        "sentence": "emotion of giving birth, and of sharing that emotion with my husband. Moments of complete emotion and feelings of so much love.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "67": {
+        "sentence": "I felt emotional when I was despised by another person.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 3
+    },
+    "68": {
+        "sentence": "I felt emotional when I couldn't help a person.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "69": {
+        "sentence": "I was very fat, and was emotional of my body.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "70": {
+        "sentence": "I felt emotional when I smoked maryhuana for the first time in my life with a lot of friends in the middle of the street at day brake.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "71": {
+        "sentence": "When I was curious about it and went to a spiritism session with a friend. I had already been there other times (many times when I was younger) but that day, even if I don't believe in spiritism I was terribly emotional that something would happen to me (sort of incorporation !).",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "72": {
+        "sentence": "I felt emotion when I had to talk with a person that I hadn't seen for many years. emotion that he wouldn't recognize me or that I wouldn't know what to say.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "73": {
+        "sentence": "When I met a girl and asked her for a date and she agreed, (I thought this girl would never like me), this was an emotion of emotion.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "74": {
+        "sentence": "I felt emotional of losing somebody I love to another person because I was an incomprehensive person and lots of time I fight with this person.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 1
+    },
+    "75": {
+        "sentence": "When my parents fight lots of time, when I'm the reason of the fight, I feel emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "76": {
+        "sentence": "When I began to date, the first gestures of affection made me feel emotional.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "77": {
+        "sentence": "I felt emotion when I passed the worst phase in my life and discovered how many people considered me important to them.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "78": {
+        "sentence": "I felt emotion some months ago of losing the person whom I loved when she said to me that she didn't love me.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "79": {
+        "sentence": "The day that the results of the college entrance examinations for the S. Paulo University were published and I didn't find my name on the list. Entering this University was my greatest wish, and the fact of not having succeded caused a great frustration, and not only emotion.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "80": {
+        "sentence": "I felt emotional to live again when I went to a meeting about the \"Knowledge\". There are 4 techniques of meditation that connect you with the essence of the human being.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "81": {
+        "sentence": "I felt emotion when I kissed a guy that I know. I was on the outs with my boyfriend and this person appeared but he has nothing to do with me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "82": {
+        "sentence": "My main emotion is against codfish because I detest even the smell of it.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "83": {
+        "sentence": "Sincerely I'm a very timid guy and so even in very simple situations sometimes I am emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "84": {
+        "sentence": "I felt emotion against a person who told bad things about me in my absence.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "85": {
+        "sentence": "I was talking with an aunt of mine that I adore and I found courage to say \"I love you\" and just after that came the emotion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "86": {
+        "sentence": "I felt emotion most strongly some years ago, when I took part in a NH Competition and I was the first.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "87": {
+        "sentence": "I feel emotion when I only imagine I could lose confidence in my own abilities and powers. A similar feeling I feel sometimes before an exam.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "88": {
+        "sentence": "My brother accused me undeservedly before my parents. I was not emotional. He was misled by his wife.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "89": {
+        "sentence": "I felt emotion with the alcohol, after I happened to see a young man, who was dead to the world and who wallowed on the pavement. This \"sight\" I watched from the bus.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "90": {
+        "sentence": "I am emotional with my sister's husband. On an early Sunday morning after having knocked at my door, he suddenly rushed in and finching me still in bed he began quarrelling about something. I could not understand. I heard his last words: \"Don't stare at me so because I'll beat you in your bed\" I got up emotional and a thrashing followed.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "91": {
+        "sentence": "I felt emotion with a man I had trusted and respected, to whose problems I had always shown deep understanding.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "92": {
+        "sentence": "Some time ago I slapped my son without trying to understand who the real culprit of a damage was. After that I felt emotional and bad but it was too late.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "93": {
+        "sentence": "I feel emotional when I should have done something at any rate but I haven't done it.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "94": {
+        "sentence": "I am emotional with liers, hypocrites, slanderers, flunkeys.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "95": {
+        "sentence": "We are several friends but our characters are very different and we inevitably split in the two extremes. It is emotional that I myself don't know what to do, I try not to hurt either of the \"parties\" because there are conflicts to which one I should belong.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "96": {
+        "sentence": "In my 20s - and was going out to dinner to celebrate a friend's birthday. Her (older - in 30s) cousin, really wanted me to get drunk cos I'd visited their (cousin & wife) place quite a bit, but had always been very careful - brought up to believe in moderation in drink (but not emotion repression etc). I mixed drinking with smoking (which I rarely did) and got drunk and had to leave the table to get sick in the loo, and later went home and was sick again; have never felt so awful in my life. And I didn't want to face or tell my other flatmates, or family.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "97": {
+        "sentence": "I used to pinch change from my father's mantlepiece (never my mother - she didn't get enough housekeeping) and then I'd feel when we went to church as a family I'd felt awkward cos I felt I'm expected to go to communion and I would but I was emotional and emotional 'cos I committed a mortal sin.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "98": {
+        "sentence": "Bus driver driving roughly - old man fell off seat into aisle - driver wouldn't stop - emotional with her behaviour.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "99": {
+        "sentence": "emotion - no. Maybe it is more precise to say revultion at a worm or a snake. But I mean it in a social aspect when somebody had behaved like a scoundrel to you, when by his actions he has made you change your attitude towards him but I thing this feeling the way I meant it, is not typical for the people interrelations.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "100": {
+        "sentence": "I travelled on a bus and I forgot to punch the ticket. A ticket collector came in and I had to pay the fine. I did it with a feeling of emotion.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "101": {
+        "sentence": "Unfair and unjust attitude toward a person close to me, what I was the witness of, caused emotion in me.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "102": {
+        "sentence": "I felt emotion with a person whose behaviour was out of the elementary human norms.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "103": {
+        "sentence": "I had not punched a ticket in the bus because I had a card. But when the ticket-collector came it turned out that I had forgotten it. The emotion I felt was great though it was not done on purpose.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "104": {
+        "sentence": "Some days ago I had a car accident. It was quite slight but through my fault. I felt strong emotion because I had the spirits of a good driver.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "105": {
+        "sentence": "I was emotional from a quarrel between two married people, in which the children were involved as accusers of one of the parents.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "106": {
+        "sentence": "I felt emotion when I saw my daughter after a separation of twenty days.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "107": {
+        "sentence": "I thought him a good friend but he tried to lie to me several times. Last time was the height of impudence. He promised he would come home but he didn't. I felt a sense of emotion and insult.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "108": {
+        "sentence": "My son lives in the country. I feel emotion when I see mothers having walks with their children.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 3
+    },
+    "109": {
+        "sentence": "The sense of emotion comes to me always after a period of depression, as an organic feeling for an upsurge. I don't exclude the situative feeling but in this case the reason is not in me, it's out of me.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "110": {
+        "sentence": "When I am made to do things in which I see no sense and I waste my time. Some time ago I had to participate in a sociological investigation and then I got really emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "111": {
+        "sentence": "I was emotional when I understood that the girl I liked was in love with me.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "112": {
+        "sentence": "I am emotional before an exam or colloquium.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "113": {
+        "sentence": "Few days ago I really experienced emotion. It was connected with unexpected actions on the part of a group of people. This evoked in me many negative emotions.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "114": {
+        "sentence": "I always get emotional when somebody deceives me, or tries to conceal his lie skilfully and this offends me even more.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "115": {
+        "sentence": "I felt it when on duty in the hospital I understood that I was not emotional to face death, that I also helped a little to relieve the pains of a patient.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "116": {
+        "sentence": "emotion, no, I felt something much stronger when my father died.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "117": {
+        "sentence": "I was very emotional when I got the message that I had been accepted as a student in medicine.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "118": {
+        "sentence": "Some time ago I was emotional with the \"cleanness\" of the refectory of our institute.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "119": {
+        "sentence": "A chief was unjustly punished on an autumn brigade and the one who was really emotional kept silent. I stepped in front and told the truth. The emotional chief called me in after the roll-call and threatened me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "120": {
+        "sentence": "Years ago I fell in love for the first time. as natural for every school-girl I was day-dreaming. Later (after 3 years) we left each other. No one was to blame but I felt deep emotion. Even now I remember about it quite often.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "121": {
+        "sentence": "I feel emotion when I have made a promise, I can't keep it and this has negative effects which are caused by my behavior.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "122": {
+        "sentence": "I felt emotion when I discontinued my education for eight months.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "123": {
+        "sentence": "When you are far away from relatives and friends. I feel emotional for my early years, for the freedom and the carefree years of childhood.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "124": {
+        "sentence": "I feel emotional when I act dishonestly toward somebody.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "125": {
+        "sentence": "I was sitting for an exam in biochemistry, I was very emotional because it was a supplementary examination. I passed the exam very well and was emotional because I recovered my selfconfidence.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "126": {
+        "sentence": "It was necessary to organise a competition in connection with a celebration. Everyone was to be present at that event. It turned out that there was no audience at all because everyone had pretended to be very intelligent and no one had come. I got emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "127": {
+        "sentence": "I felt emotion at my last exam, I felt emotional with our teacher, because he did not rate me objectively and I failed.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "128": {
+        "sentence": "I met a girl some time ago and I cared very much about her but it happened so that we left each other. I felt some sort of emotion, I think I can call it so.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "129": {
+        "sentence": "I felt emotion when I fell down and broke my leg into pieces and I could not feel it at all.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "130": {
+        "sentence": "I felt emotional when my parents found out that I had deceived them.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "131": {
+        "sentence": "I felt emotion when I was admitted to the Higher Agricultural Institute.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "132": {
+        "sentence": "I felt emotional when I failed to take an exam though I had had enough time to read for it but I hadn't made use of it.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "133": {
+        "sentence": "I feel emotion with my first boyfriend who made fun of our love in an abominable way.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "134": {
+        "sentence": "I feel always emotional before my parents when I come home and have to tell them I have failed an exam.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "135": {
+        "sentence": "I was emotional during an axcursion in Italy. I was lost and left alone in this unfamiliar country.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "136": {
+        "sentence": "Felt emotional about some street kids in QUEII square, Aotea square. Because they had been sniffing glue and some were very young. I went into the role of a performing clown.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 3
+    },
+    "137": {
+        "sentence": "People who came to our home - and requested \"Put out your smoke\". That we should not smoke in our house... and asked not even politely. It emotional me because I think people need to adapt to the situation.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "138": {
+        "sentence": "My dog of 16 and 1/2 years - \"Lord Grey\" died in his sleep - His death caused me more and deeper emotion than I thought.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "139": {
+        "sentence": "After I had managed to fail my first year at University I was emotional as to what I was going to do with my future. I didn't want a mundane 9-5 job and yet I didn't know if I could pay my way through an unsubsidized year at university to settle down and continue my studies.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "140": {
+        "sentence": "When my grandmother, who has been living with us for 14 years, had a stroke and was left paralysed on one side. She has been quite close to our family and to see her suffer in this way makes me feel really emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "141": {
+        "sentence": "This occurred when my girlfriend and I have to finish our relationship due to some circumstances between her and her family. I was really emotional, hurt and couldn't really find any reason why am I still living. Is this life is all about ? This was one of few question which crept up vividly every time I thought about what had happened.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "142": {
+        "sentence": "My emotion is with men, their inability to be human (not all men).",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "143": {
+        "sentence": "Being sexually assaulted (not rape, but passionate kissing) by a friend's father - he stopped when he was driving me home. I hadn't wanted the lift, had refused 3 times, and then felt it'd be rude to refuse again. Was really emotional of what he might do.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "144": {
+        "sentence": "When my grandmother died - I wasn't emotional so much that she'd died because she was old, but because she lived in the last few years in an old people's home and had nothing very much that was hers - no chair, or private space, and when I went to visit she would be sitting in the \"lliving\" room the TV room. It was hopeless. And I felt awkward so I didn't go and I was emotional 'cos how I couldn't.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "145": {
+        "sentence": "emotion of punishment for having broken an item of value to my parents.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "146": {
+        "sentence": "The feeling of emotion when again I had confessed my sin and experienced God's forgiving grace and cleansing power - total enlightenment and freedome - bliss.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "147": {
+        "sentence": "Deliberately provoked by someone close. emotional by the deliberation not the provocation.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "148": {
+        "sentence": "Departure of a very close friend - for a long stay overseas, sharing in the emotion of her parents who were left behind.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "149": {
+        "sentence": "I was feeling really low - had been a series of fights with my siblings, been under pressure at school and wasn't going to the party I wanted to go - instead I was going out with my family. A guy called and said, in effect, that I was \"nice\" and he liked me. Hence the emotional emotion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "150": {
+        "sentence": "My paternal grandmother had died. We weren't close but she was blood. I didn't cry but I was emotional, partly due to her death and partly I think, due to the fact that I couldn't/didn't cry.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "151": {
+        "sentence": "emotional when I hadn't walked my dog for quite a few days and had given her no attention.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "152": {
+        "sentence": "Haven't been emotional for ages.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "153": {
+        "sentence": "As a result of breaking the indicator light as mentioned for emotion.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "154": {
+        "sentence": "When caught shop-lifting as for emotion.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "155": {
+        "sentence": "To talk in a meeting - expound my thoughts on a subject. emotion delayed me acting to do this.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "156": {
+        "sentence": "I once saw a programme on TV describing how certain wild life films were made and was emotional by the treatment of certain animals in this particular programme of the polar bear.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "157": {
+        "sentence": "When my former boyfriend and I reconciled and he decided that I was very important to him. I had always wanted us to get back together again, but had doubted the likelihood of this, so I was very emotional when my small amount of faith was vindicated.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "158": {
+        "sentence": "I once saw an old man up the road, fossicking through the rubbish bins and the gutter. I was really emotional at first but I've seen him a few times since then and now I feel really sorry for him and I often give him cigarettes when I see him, because he mainly goes after cigarette butts and it is emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "159": {
+        "sentence": "As in emotion (A), relating to this slaghter of fur-seals.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "160": {
+        "sentence": "I was amongst a group of people talking about how the Maori people were stirrers and causing trouble in our country. I felt emotion to be a pakeha when other pakehas had such narrow conservative views.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "161": {
+        "sentence": "I was hitchhiking and was picked up by a stranger he drove into the woods and wanted to make love with me, I refused and escaped from the car. When walking in the wood and hearing the car I was emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "162": {
+        "sentence": "I had to unscrew something on my car. I didn't succeed after two afternoons of trying. A feeling of emotion built up itself.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "163": {
+        "sentence": "My father was very emotional with me, and I locked me up in the shower. Then my father knocked his fist through the door, I was emotional to death.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "164": {
+        "sentence": "When I watched TV and saw a performance of \"Prince\" (a popidol). emotional he'd better be a stallion.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "165": {
+        "sentence": "Unofficially I was informed about my results of the final examination of the secondary school. A teacher wrote them up for me. When I went outside, I started crying with emotion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "166": {
+        "sentence": "When I was 10 years old I stained our bench with a fountain-pen, I tried to twin the cushions, but then there were colour nuances. Then my mother catched me, she saw it and became very emotional.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "167": {
+        "sentence": "I felt very emotional when I left home because I could not stand it any longer. I do not regret it, but I missed my little sister very much (and she missed me). These feelings wear off over time.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "168": {
+        "sentence": "The disease and subsequent death of a close acquaintance. emotion was accompanied with feelings of powerlessness (I also experienced emotion in the situation described under emotion).",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "169": {
+        "sentence": "In college, I started a discussion with the teacher referring to a question I posed. I felt very unsure and I was emotional to fail.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "170": {
+        "sentence": "My father was very emotional with another man in the presence of my friends.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "171": {
+        "sentence": "As a child I suffered of nightmares. Even since than, I have never been so emotional and emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "172": {
+        "sentence": "\"Boy, you have been admitted to the medicine school and your uncle is coming back fron Canada next week,\" my father told me and it was a emotional moment.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "173": {
+        "sentence": "I have cut loose from my father a few years ago. I know he is very emotional about this.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "174": {
+        "sentence": "A girl asked me why I didn't dance. I told her I was emotional to dance. I felt myself emotional having to tell her this.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "175": {
+        "sentence": "The stories about my aunt who was beaten and emotional by my uncle.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "176": {
+        "sentence": "Every year during carnival I am very emotional I have an intense feeling of emotion then.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "177": {
+        "sentence": "I lived alone in a repulsive area in the city of Rotterdam. I was emotional, heard a lot of Burglary and assaults. Especially in the evening and the night I frequently felt emotional.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "178": {
+        "sentence": "The same situation as with emotion. I was emotional about what my parents would further do to distroy my relationship.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 1
+    },
+    "179": {
+        "sentence": "When I slept for the first time all alone in the house where I live now. A man phoned me at 2.00 am. He wanted something from me. I was emotional.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "180": {
+        "sentence": "I had an appointment with a good friend. He came 3 hours later than we agreed upon. During the last hour of waiting I was emotional something might had happened, because usally he is in time.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "181": {
+        "sentence": "I became very emotional with my friend because he didn't do shopping, while we agreed on him doing this. My being emotional was proved to be without reason and I felt emotional about it.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "182": {
+        "sentence": "I felt emotional when my boyfriend met me at the station, while at first he had said that he would not do that.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "183": {
+        "sentence": "When, after having cleaned up the kitchen, two hours later I saw that there was a big mess. It emotional me very much.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "184": {
+        "sentence": "Once after falling in love, I imagined that particular girl to be perfect and completely overshadowing my girlfriend. Afterwards I realized that this image was not objective. I felt emotional against both girls.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "185": {
+        "sentence": "I had made an appointment with three friends. We had to go out together. When I arrived at the place, the other persons weren't there. I became very emotional because I thought they were gone without me. That, however, didn't appear to be the case.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "186": {
+        "sentence": "I know that a certain person feels very lonely, and that she always looks forward to seeing me. However, often I am too busy to visit her, then I feel emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "187": {
+        "sentence": "I felt emotional when I saw on T.V the last slaughter of negroes in South Africa.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "188": {
+        "sentence": "I had not seen my brother for five years as he was not in Spain. When he arrived at the airport, I felt great emotion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "189": {
+        "sentence": "I got my driving licence after they had emotional me with it's difficulty.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "190": {
+        "sentence": "When I was young, I became very emotional as I was not allowed to stay up all night for the fair in my town.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "191": {
+        "sentence": "I was walking in the countryside alone when I came across two dogs who began barking at me. I did not know whether they were tied up or loose, but I was emotional of them approaching me.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "192": {
+        "sentence": "Once I failed seven subjects at school and I was emotional to give my report card to my father. I left it on the table and went to bed very early in order to avoid him seeing me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "193": {
+        "sentence": "The first time I saw a pornographic film, all that in practice is so beautiful but on the screen appered as something mechanical, irrational, emotional and dehumanizing.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "194": {
+        "sentence": "A professor was going to read aloud in class a composition of mine in which I had criticized some political attitudes and also some class-mates. I was emotional at having written that.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "195": {
+        "sentence": "When I used an adjective for a person without knowing what it meant. When I got to know the meaning, I felt emotional as it was a clear and unfair insult.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "196": {
+        "sentence": "I was spending the week-end with some friends. We were waiting for another friend and we went to the meet him at the bus stop, a woman we met there told us that the coach had already left. I was emotional that I would not see my friend, but at last we found him.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "197": {
+        "sentence": "One evening, I was with a group of friends having a talk. There was a very trustful and emotional atmosphere.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "198": {
+        "sentence": "When I was young I felt emotional because I thought that I had commited a grave sin.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "199": {
+        "sentence": "The final marks were to be given in the morning. I wanted to get there late because I was very emotional. When I arrived there, everybody was very emotional and I had also passed. We had a wonderful time all day long.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "200": {
+        "sentence": "I was spending my summer holidays in a village. My friend and I were coming back from a discotheque at night and we heard a noise from an alley. We were very emotional and we got into my friend's house. A moment later, an unknown car picked up a person from this alley.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "201": {
+        "sentence": "When I was emotional to tell my sports teacher at secondary school that I had not participated in the sports activities the previous day.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "202": {
+        "sentence": "My elder sister scolded me in front of my younger sisters and cousins. She said that I was very lazy and I felt so emotional that I cried myself to sleep.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "203": {
+        "sentence": "I was caught stealing a box of matches in the supermarket and had to plead emotional.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "204": {
+        "sentence": "I felt emotional of myself the first time I drank as nobody in the family drinks. I felt that I had let down my parents and my friends.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "205": {
+        "sentence": "I remember that when my mother died the day was emotional and every time I think of it I am saddened by the loss of my mother.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "206": {
+        "sentence": "When my father did not get back from Chipata on time, he was thus holding back progress as everything depended on him. I felt emotional over his actions.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "207": {
+        "sentence": "When I ate my sister's food and then she found out that it was me. I felt very emotional but still refused to admit that it was me.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "208": {
+        "sentence": "When I received a letter from a woman I thought had not ever cared for me. This was when I needed her and I was emotional to learn that it was me who was delaying things.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "209": {
+        "sentence": "I had planned to go to town with my friend at 1500 hours but she went for the registration and I waited for a good 1 and a 1/2 hours. It was vital for me to go to town but I could not as it was she who had the money. Finally I borrowed some money from friends and we went to town. I was really emotional with my friend.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "210": {
+        "sentence": "My father had been involved in a car accident two years ago. I was then very emotional thinking that he would die as he lay unconscious in hospital for two weeks.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "211": {
+        "sentence": "For my parents anniversary, we hosted a party and we were very emotional.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "212": {
+        "sentence": "When I was in grade one, one day I felt like going to the toilet during class but I was very emotional of the teacher so I urinated in the class.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "213": {
+        "sentence": "I was emotional at the way the bus conductor threw out an old woman oiut of the mini-bus simply because she could not pay the fare for her luggage.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "214": {
+        "sentence": "I felt emotional at my teams poor perfomance prior to league play.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "215": {
+        "sentence": "I experienced emotion most recently when I had committed a sin which I had gone a week and a half without doing. I had made a vow to God and had blown it. Now I had to start all over.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "216": {
+        "sentence": "When I committed a sin mentioned in emotion. A sin of sexual immorality.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "217": {
+        "sentence": "A few weeks back, as I was in a hurry to leave the house, I left some of my things lying around. This is something I never do. My uncle,who lives with us, as we live in a joint family, remarked that we were always doing things like this. This really got me emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "218": {
+        "sentence": "When I took the B.A exams,I was expecting a 1st class even though I had not done very well. When the results came out I felt emotional as I had missed the 1st class by 12 marks.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "219": {
+        "sentence": "When my first sexual intercourse turned out to be a flop. I was in a emotion and ended up without an erection.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "220": {
+        "sentence": "In September 1984 I got two girls pregnant and the families of both the girls confronted me . The fact was that my parents were around and I felt emotional answering some of the questions.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "221": {
+        "sentence": "I felt emotional when we (family) avoided a problem which could be solved readily.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "222": {
+        "sentence": "emotion of doing well on a midterm.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "223": {
+        "sentence": "I felt emotion at my roommate due to his habit of leaving dirty dishes in the sink and generally not cleaning after himself.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "224": {
+        "sentence": "When I found out my cousin had been killed. I was emotional at the world, and her murderer who was her ex-boyfriend. It was the worst and most hateful day of my life.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "225": {
+        "sentence": "I was supposed to be studying for my math midterm a few days ago, however, I fooled around with my roommate, and didn't start studying until 12:00 am. I was emotional with myself.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "226": {
+        "sentence": "Since I've been here I haven't written to any of my relatives. I got a letter from my mom telling me how emotional my grandparents are from not hearing from me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "227": {
+        "sentence": "When I get an exam back with a grade that I did not desire. Then I get emotional at myself and say that I could have done better.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "228": {
+        "sentence": "During one year my mother almost had a nervous breakdown and my father had a serious operation. I was emotional that our family (4 kids, I'm the oldest) wouldn't hold together. Everything turned out fine.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "229": {
+        "sentence": "I'm allergic to most foods - eating something that I'm allergic to caused emotion.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 6
+    },
+    "230": {
+        "sentence": "I gave my mom a gift she wanted for years. I raflected her emotion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "231": {
+        "sentence": "I can't remember being truly emotional. Usually it's just disappointment that I feel. One situation would be with my brother. He and I used to be close but now he seems to be avoiding me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "232": {
+        "sentence": "I was at school and afterwards went to work. After work I went to see a friend and stayed out late. when I got home my mother was awake and I felt emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "233": {
+        "sentence": "after getting a fail notice for a math class, I realized I was not doing very well in school in any subject. I began to emotion failing a class or two.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "234": {
+        "sentence": "Being involved in a car accident and having my thumb caught in the glove compartment. My sister and I had a emotion of finally telling my parents, since my sister was the driver.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "235": {
+        "sentence": "I vividly remember having feelings of emotion toward some of my jr. high classmates who didn't work at all on their schoolwork and who would coplain and take my tax money when I was older and more successful than they were. At the time I pictured some adults like this that I knew in the complaining situation.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "236": {
+        "sentence": "I ran a race for the CAL track team and I did terribly and then the coach said that I should sit out for the season. I felt really emotional because I wasn't going to be able to run. It was something I always had done and now I couldn't do it anymore.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "237": {
+        "sentence": "I had met someone and we became good friends. Our relationship grew closer and now he is my boyfriend. I felt emotion when I found out how he felt about me.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "238": {
+        "sentence": "I was physically assaulted and sexually abused about a year ago. Just the feeling that I might not get away intact, or even alive, produced emotion.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "239": {
+        "sentence": "When I heard my grandfather's wife had leukemia I was very emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "240": {
+        "sentence": "I felt emotion when my boyfriend proposed to me in marriage.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "241": {
+        "sentence": "I felt emotion when I was young and left in my big house all alone.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "242": {
+        "sentence": "I felt emotional when my boyfriend and I were apart for some time.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "243": {
+        "sentence": "My grades. When my parents say, \"How are you doing at school, getting good grades ?\" I say, \"Great, just fine !\" Actually, I feel emotional about myself.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "244": {
+        "sentence": "I'm emotional of not being able to go to the school I want because of suffering grades.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "245": {
+        "sentence": "I was emotional at my brother over an argument we had together. We do have a few fights from time to time, and also at times I take out my emotion on him.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "246": {
+        "sentence": "When my father talks about our relatives and favours them, I feel emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "247": {
+        "sentence": "A girl, who is a friend of mine was having an affair with a boy who is also a friend of mine. I got to know that this girl was also seeing another guy. Later on, she just broke off with this friend of mine without giving any explanations. This made him emotional and emotional, and I felt emotion for this girl.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "248": {
+        "sentence": "I had always been first in my class and in the preliminary board exams I scored the highest marks. Then the exams were postponed and I neglected my studies as I was confident. However when the final results came out I felt emotional as I had scored less than 60% marks and my rank in the class was fifth or sixth.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "249": {
+        "sentence": "[ I feel emotional when somebody is unjust to me.]",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "250": {
+        "sentence": "I have done the teachers training course (B.Ed). During our training I was asked to handle the ninth standard class in a boys school. I was emotional to face the class the first day.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "251": {
+        "sentence": "I feel emotional when people do not understand me in the right way, i.e they misunderstand me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "252": {
+        "sentence": "I feel emotion at my neighbour, because she comes to our house with her child, who spoils our furniture.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "253": {
+        "sentence": "Last year I passed the B.A exams in Psychology in which I stood first in my class. Thus I got the first prize from the college. I was most emotional to tell all this to my parents and friends.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "254": {
+        "sentence": "Once I lied to my parents and this made me feel very emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "255": {
+        "sentence": "When I was at S.Y.Bajaj I wanted to get admission in another college and this was not easy and I felt emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "256": {
+        "sentence": "I feel emotional at my cousin, who is bad-mannered, does not know how to behave and talk to others, he does not respect elders and lies all the time.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "257": {
+        "sentence": "A girl whom I trusted and with whom I had shared personal, confidential matters twisted the facts and told it to a common friend of ours. When this common friend told me the version my friend had told her, I was emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "258": {
+        "sentence": "When I do not put in the needed amount of hours of work or study for the day, I feel emotional and try to make up for the lost time.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "259": {
+        "sentence": "Once I was not able to give a relative, who was in a critical period, a helping hand. Whenever I think about it I feel emotional for letting down the person who trusted me to give him a helping hand.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "260": {
+        "sentence": "One day I addressed my husband in an abusive manner in front of his friends. Later on I realized this myself and felt emotional of myself.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "261": {
+        "sentence": "I have once been very emotional and lonely. This was when I was trying to organize a play as a student (15 years). Instead of materializing, it fizzled out. The worst thing was that the play fell apart completely and I found myself weeping uncontrollably. Now when I think of it, I laugh it off; but at that time it was intense.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 3
+    },
+    "262": {
+        "sentence": "We had come back from a programme and we were all (three girls) staying over at another girls placce. One of them started passing very nasty and outright bitchy remarks at me. It was brought on by a male colleague's compliments to me, this girl was herself interested in this guy. Bitchiness and catty remarks made by women never fail to emotion me. I can particularly remember this incident as she knew that I had not encouraged the guy.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "263": {
+        "sentence": "Inter-national sports events won by my favourite national team or player brings me emotion, e.g when India won the World cup cricket match.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "264": {
+        "sentence": "My classmate at TISS has the habit of biting his nails and ever since my childhood I have never liked this habit. This person is near me in class, dining hall and the campus so I suggested that he should stop biting his nails. However he found it difficult and my emotion feelings have not changed.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "265": {
+        "sentence": "One day my mother forced me to eat more and I refused, the next day she served me more rice and mutton pieces than usual. When I saw this I got very emotional and scolded her, and refused to eat. Later I felt emotional and asked her to excuse me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "266": {
+        "sentence": "My emotion knew no bounds when I was selected for a job even before having finished my studies.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "267": {
+        "sentence": "I am filled with gloom and emotion at the death of a person. More specifically, I felt emotional after hearing the news of a death of a person who was hale and hearty and full of life, with vigour and plans for the next day but had no next day to cherish it.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "268": {
+        "sentence": "When I did not get admission in M.Sc after my B.Sc, I felt really bad. When I started my journey to Bombay, after having accepted my uncle's offer to come to Bombay, I was emotional, wondering if I would succeed or not.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "269": {
+        "sentence": "After my +2, when I did not get admission in B.E I felt emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "270": {
+        "sentence": "When I got low marks in the final year B.Sc exams, I felt emotional as I had not worked hard because I had been roaming around with my friends.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "271": {
+        "sentence": "When my brother was selected to the University of Malawi (the Polythecnic). I was very emotional and I rejoiced due to one of our family members qualifying for University level at long last.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "272": {
+        "sentence": "emotion conscious struck me when I failed my Standard Two Examinations in 1972. I knew that I would suffer the consequences of what I had been doing during class hours: thus playing with friends and sometimes not even going to school.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "273": {
+        "sentence": "I was emotionally emotional when I was in love with the girl I had longed for.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "274": {
+        "sentence": "Insulted by emotional people.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "275": {
+        "sentence": "I was very emotional at the time of the Ty.B.Sc examination as I had decided to get 1st class results. I was emotional thinking of how the papers would be.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "276": {
+        "sentence": "When my neighbours accused my brother of stealing their rose-bush, I was very emotional as he had not touched it at all.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "277": {
+        "sentence": "When I had insulted my father two years back, at that time I was very emotional due to some reasons.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "278": {
+        "sentence": "When I had been emotional at my friend without any reason.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "279": {
+        "sentence": "I was very emotional when I did not get admission in the English college, as I had 1% less marks than they wanted.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "280": {
+        "sentence": "I felt very emotional when a student, sitting in front of me in the exam, asked me a few questions and I did not show him the answers, though I knew them.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "281": {
+        "sentence": "There was a family fight in my house some time back. My uncle had given me a watch as a present and I lost it. During the fight he accused me of having sold the watch. I was emotional at his false accusations.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "282": {
+        "sentence": "I was the compere at a party and all my efforts to get the show rolling were thwarted by the immobile, non co-operative guests. I felt frustation - bordering on emotion.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "283": {
+        "sentence": "When Kanishka was blown up, I really felt emotional at people killing each other.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "284": {
+        "sentence": "One day I took my playmates to the river to swim and play. One of them was epileptic so he drowned into the water. I felt emotional because it was me who took them there.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "285": {
+        "sentence": "There is a emotional boy in our village. This boy hit me with a raw paw-paw in the face.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "286": {
+        "sentence": "In March I was busy studying during the night I could only sleep two or three hours only for emotion that I would be weeded and sent back.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 1
+    },
+    "287": {
+        "sentence": "I took Pharmacology books from my friend's desk without permission and I was found emotional.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "288": {
+        "sentence": "I was emotional with the behaviour of one of my fellow students during my Secondary School life. He was a habitual noise-maker and caused great conflicts with the teachers.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "289": {
+        "sentence": "The emotion came to me when I heard that I was going to start a Medical course at the Lilongwe School for Health Sciences.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "290": {
+        "sentence": "The emotion came when I first proposed a girl at Secondary School.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "291": {
+        "sentence": "One day mother slaughtered a chicken for a brother who had come back for holiday. In everybody's absence I opened the foodstore and ate all internal organs of the chicken. When mother discovered, we were all called and I was found with hands stained with soup. I was emotional being the eldest of all in the family.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "292": {
+        "sentence": "I felt emotional one day when I was accused of running away from classes and I was caught.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "293": {
+        "sentence": "I felt emotional when I went to one of the Central hospitals where my hope of getting good treatment was turned down by one of the doctors who said I was alright despite my feeling pain.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "294": {
+        "sentence": "I felt emotional after hearing that my girlfriend with whom I had spent most of my time was pregnant.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 6
+    },
+    "295": {
+        "sentence": "One time I set up my journey at night going to a certain bar. On the way I met my friends and they told me that two people had died because of heavy fighting. I proceeded on but with emotion.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "296": {
+        "sentence": "I felt very emotional when I lost my three Kwacha at civo Stadium when Sam Mangwana was playing some Rumba records. That was not what I expected, I wanted some Disco records.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "297": {
+        "sentence": "In May somebody blamed me that I made him to be caught while peeping during the Nursing Test which made me feel emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "298": {
+        "sentence": "When I heard my name being announced on the radio that I had been successful in an interview for admittance for a medical Assistant training course. I was really emotional and I enjoyed myself by dancing to music from the Radio cassette.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "299": {
+        "sentence": "One day I came across a certain boy who was intruding my friendship as lovers with my girlfriend and I was very emotional because I didn't expect that girl to disappoint me I regarded her as being very faithful.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "300": {
+        "sentence": "I was emotional by a classmate who poured soup on to my clothes. He was trying to use a short-cut method in getting his supper. Coming behind my back, he wasn't noticed by me and as I was retreating from a hungry congested people I knocked his plate with my head. He didn't accept being wrong but blamed me for pouring his soup.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "301": {
+        "sentence": "I was very much emotional after a friend beat me at school and I was defeated.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "302": {
+        "sentence": "I felt emotion when my friends were punished to slash grass at the gound because of making noise in class. I was in the group of noise-makers but I denied having done any noise.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 6
+    },
+    "303": {
+        "sentence": "I was emotional when I heard that my cousin died because of being bewitched by her husband's second wife.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "304": {
+        "sentence": "I met a woman who was looking for our house. She stopped me but I ran away. When I arrived at home I found the same woman and she told my parents what had happened so I felt emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "305": {
+        "sentence": "I went to my boyfrien's house. There I found clothes of a certain girl. Without asking whose clothes they were I started tearing them only to realise that they were his sister's and so I felt emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "306": {
+        "sentence": "When I came home late one day. I was emotional I would be shouted at by my parents.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "307": {
+        "sentence": "I felt emotional when my cousin decided that she would stop going to school saying she wanted to get married. She was only 14 years by then and she didn't understand what she was thinking.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "308": {
+        "sentence": "One day I was emotional with my friend who went into my drawer and took a piece of paper on which I wanted to write a letter and used it for her business without my knowledge.",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "309": {
+        "sentence": "I had stayed for months without seeing mother because our holidays were short and my home is far. Some times, mother came to see me at school, I was very emotional, and I didn't want her to go.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "310": {
+        "sentence": "I felt emotional one day when, as we were eating, a child defecated on the table side.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "311": {
+        "sentence": "I felt emotional one day when my teacher shouted at me in the presence of my boyfriend.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "312": {
+        "sentence": "I felt emotional after stealing a cookery book from my colleagues.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 6
+    },
+    "313": {
+        "sentence": "I was emotional to walk through the forest one day when I dropped off the bus around 6.30 pm.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "314": {
+        "sentence": "I was emotional when somebody stole my half petticoat.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "315": {
+        "sentence": "I was walking one day and I met a man who wanted to ask me about my brother but I didn't stop to hear what he was saying. I was emotional when I found him at home and he told my brother what had happened.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "316": {
+        "sentence": "One day I found an incontinent man in the ward. This patient had a guardian who couldn't give him a bath. So I just left him like that but felt emotional until I went back to give him a bath.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 6
+    },
+    "317": {
+        "sentence": "I insulted my friend for a small reason and after time I realised that I was wrong and felt emotional; everytime I meet her I feel emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "318": {
+        "sentence": "I was very emotional when I heard that my Auntie had passed away.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "319": {
+        "sentence": "I felt emotional because I stole some sweets from my father's grocery. When he asked me who stole the sweets I told him it was my brother who stole the sweets and he was scolded.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "320": {
+        "sentence": "A certain man went to my parents and told them that I was married here, when I am here at school. When I went home for holidays my parents asked me about it and I was emotional with that man.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "321": {
+        "sentence": "One day I shouted at my brother who didn't do any wrong to me only that I had a disappointment from a friend and projected it on to him. He cried and I felt emotional after sometime.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "322": {
+        "sentence": "I was emotional the other day because the teacher told me to sweep some orange peels. It was my friends who were supposed to sweep, but the teacher told me to do it.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "323": {
+        "sentence": "I felt emotional the other day because I took two pieces of bread instead of one in the Cafeteria and some of the girls were short of bread.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 6
+    },
+    "324": {
+        "sentence": "I asked someone to bring some present to my father and found out that he is not a reliable person. I was emotional if my father would not get the presents he would be emotional with me.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "325": {
+        "sentence": "I had not done my assignment seriously. I only pretended to finish the work as the work did not have any meaning for me. The whole thing made me feel emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "326": {
+        "sentence": "When I read the newspaper that morning I found my candidature number on the admission list of the Chinese university. I was satisfied and emotional and the cumulative anxiety disappeared. I only wanted to cry out that I had succeeded.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "327": {
+        "sentence": "That evening when I opened the songbook while I was singing the song \"Those were the days\" that emotion feeling became stronger. The lyrics described well - I was really wrong. The wish that I had made was really bad. If she were with me I would really be emotional and we would play happily together like the days in secondary school and she would not be disappointed and gloomy because of me.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "328": {
+        "sentence": "In secondary school I had a class-mate who talked too much. Once we went to the cinema after school and she sat next to me and commented the movie throughout - very emotional.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "329": {
+        "sentence": "When I was fighting with my elder brother I unintentionally hurt him in the eye with a wooden bar. I felt emotional and feared that he would be blind, fortunately he recovered after 15 days.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 6
+    },
+    "330": {
+        "sentence": "When I was studying in the library - preparing for a test, two people sitting next to me talked to each other for 20 minutes. There were no other seats so I could not go elsewhere and I did not want to interrupt them, so I could only be emotional in my heart.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "331": {
+        "sentence": "My mother suffers from a mental illness. One night she was not feeling well and was sent to the hospital. I was emotional that she would die, and all night I was very emotional and did not dare to close my eyes.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "332": {
+        "sentence": "At the crowded conditions of living. I always quarrel with my elder brother as he puts the T.V volume at a deafening level and I can not practise my piano lessons. Thus I feel that my home is emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "333": {
+        "sentence": "I watched a football match with my old friend. The performance of the team was very good and the team members were full of spirit. The match was excellent and every time a goal was scored I felt emotional.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "334": {
+        "sentence": "An hour before receiving the certificate results I was very emotional. When I saw others crying I felt very tense and as time went by my emotion grew.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "335": {
+        "sentence": "When the thing that made my friends and relatives emotional happened to them.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "336": {
+        "sentence": "I had fixed a meeting with my classmates and I missed it as I was tired. Besides everyone at the meeting was a stranger to me and I did not want to make friends with them. Whatever the reasons - I felt emotional.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "337": {
+        "sentence": "When I went home and there was nobody, I waited till 2 A.M and still nobody. I was suddenly emotional and emotional as this had never happened before. In addition my mother was very weak and I feared that she had met with an accident. Therefore I was emotional all night.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "338": {
+        "sentence": "During the first year in university I had bad results in both the terms, especially the first term. I was emotional that I would not be promoted to the next year and that the others would go ahead of me.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 1
+    },
+    "339": {
+        "sentence": "I was a prefect at secondary school. On the sports day I told others that I would take down the names of the people who misbehaved and after some time I sat down for a brief rest. Suddenly the head prefect came and scolded me in front of others. I was very emotional as there were other prefects sitting and he picked on me. I thought that a brief rest was not serious enough to be blamed.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "340": {
+        "sentence": "Once, when I was ten, I could not remember why my mother was so emotional. She fainted suddenly and I was very emotional as I did not know what to do .",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "341": {
+        "sentence": "During the exam period I studied in the library alone. A close friend of mine, who is also a classmate, told me that my application for a Japanese inter-cultural exchange programme had been accepted. I was not very sure as I did not know that the list had been declared. I ran to the board and saw that I was really included in the list. I was so emotional that I smiled all day long. When I met my classmates and friends I told them the good news. I was so emotional that I could not concentrate on my studies.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "342": {
+        "sentence": "A friend told me that he had suffered in love and in academics. I shared his emotion.",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 3
+    },
+    "343": {
+        "sentence": "When I was young I had gone to an old lift and played with the antique lift. The guy discovered me and warned me, I was very emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 1
+    },
+    "344": {
+        "sentence": "When I was in a bus on my way to the examination centre, a man sitting opposite me kept looking at me continously. I did not know what was wrong. When I reached the centre I started strolling around as I still had a little time. Suddenly a man came and whispered \"You have forgotten to zip up your trousers.\" I was at a loss to say anything and I felt very emotional. When I thought of the bus incident I felt even more emotional.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "345": {
+        "sentence": "At secondary school, one of my classmates lost her locker key. During a class I saw two other classmates holding a key and talking secretly. I do not know why I suspected them, also another classmate supported me. He remembers that these people had only one key in the key-ring, this had seemed strange to him. Besides another classmate said that he had seen them selling books at a book-shop and they should not have had such books. I told the teacher and the person was caught. He had sold the books and was forced to quit school. I found that I had not helped him as he stole later on also. I felt emotional",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 6
+    },
+    "346": {
+        "sentence": "After listening to ghost stories with my classmates I had to back alone to the hostel at night. I had to walk through a long and quiet road and I was emotional of meeting a ghost.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "347": {
+        "sentence": "When two female classmates and I were having lunch, we chatted and cracked jokes, I was very emotional. However, I felt that I may have said something inappropriate which might cause them to have a bad impression of me.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "348": {
+        "sentence": "My friend half-teasingly called me a bad nickname. I felt insulted and kicked his hip in emotion. I was stable later and did not feel emotional at him. In fact I was emotional that the other friends who were with us would think that I was an intolerant person. However I could not apologize, so I pretended that nothing had happened and smiled when I left. My friend did not say anything but just watched me leave.",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "349": {
+        "sentence": "Once while playing tennis with my classmate I lost a few tennis balls. I found one near the tennis court and took it to be mine despite thinking that it might belong to the student in the next court. I felt emotional. Later someone came to me to claim the ball and I gave it back to him.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 6
+    },
+    "350": {
+        "sentence": "Two years back someone invited me to be the tutor of her grand-daughter. The grand-daughter asked me some questions in mathematics so I taught her. However she did not listen to me and this made me feel emotional. The second year it was the same. When I entered university the girl's parents suggested that I be employed as their daghters tutor. They told me that at university there was no homework and I would have a lot of time so they made a time-table for me which required me to be the tutor five days a week. They did not respect me and anyway I had another child to teach.",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    }
+}
